@@ -1,0 +1,61 @@
+name: night-shift
+
+# The six-hour unattended run. Started by hand so the night can be scheduled, and cancellable in the
+# middle on purpose: cancelling and re-running is the pull-the-plug test, and the crew resumes at the
+# issue it was on because progress and checkpoints are committed to the run's branch.
+on:
+  workflow_dispatch:
+    inputs:
+      duration_hours:
+        description: "How long the crew may work"
+        default: "6"
+      interval_minutes:
+        description: "Minutes between issues"
+        default: "9"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: night-shift
+  cancel-in-progress: false
+
+jobs:
+  crew:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.18"
+          cache: npm
+
+      - run: npm ci
+
+      - name: Put the model key where the crew expects it
+        env:
+          MODEL_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          install -m 600 /dev/null "$RUNNER_TEMP/model.key"
+          printf '%s' "$MODEL_KEY" > "$RUNNER_TEMP/model.key"
+
+      - name: Work the night
+        env:
+          OMEGA_MODEL_BASE_URL: https://openrouter.ai/api/v1
+          OMEGA_MODEL: ${{ vars.OMEGA_MODEL || 'scaledown/toolcall-fast:free' }}
+          OMEGA_MODEL_API_KEY_FILE: ${{ runner.temp }}/model.key
+          DURATION_HOURS: ${{ inputs.duration_hours }}
+          INTERVAL_MINUTES: ${{ inputs.interval_minutes }}
+        run: node src/run.mjs
+
+      - name: Keep the log and the report even if the night was cancelled
+        if: always()
+        run: |
+          rm -f "$RUNNER_TEMP/model.key"
+          git config user.name "night-shift-crew"
+          git config user.email "night-shift-crew@users.noreply.github.com"
+          git add runs state issues || true
+          git commit -m "night shift: $(date -u +%FT%TZ)" || echo "nothing to commit"
+          git push || echo "push skipped"

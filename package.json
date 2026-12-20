@@ -1,0 +1,19 @@
+{
+  "name": "night-shift-crew",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A two-agent crew that triages incoming issue reports overnight and leaves a morning report.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/run.mjs",
+    "dry": "node src/run.mjs --dry-run",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=22.18" },
+  "dependencies": {
+    "@future-agi/omega-core": "^1.8.3",
+    "@future-agi/omega-memory": "^1.8.3",
+    "@future-agi/omega-sdk": "^1.8.3"
+  }
+}
