@@ -72,11 +72,13 @@ async function pickModel() {
     const keyFile = env("OMEGA_MODEL_API_KEY_FILE", "");
     const apiKey = keyFile && existsSync(keyFile) ? readFileSync(keyFile, "utf8").trim() : undefined;
     if (!apiKey) throw new Error("no model key: set OMEGA_MODEL_API_KEY_FILE to the vault file for this run");
-    return openRouterModel({
-      baseUrl: env("OMEGA_MODEL_BASE_URL", "https://openrouter.ai/api/v1"),
-      model: env("OMEGA_MODEL", "scaledown/toolcall-fast:free"),
-      apiKey
-    });
+    return {
+      model: openRouterModel({
+        baseUrl: env("OMEGA_MODEL_BASE_URL", "https://openrouter.ai/api/v1"),
+        model: env("OMEGA_MODEL", "scaledown/toolcall-fast:free"),
+        apiKey
+      })
+    };
   }
   const { startScriptedServer } = await import("./scripted-server.mjs");
   const { baseUrl, close } = await startScriptedServer();
