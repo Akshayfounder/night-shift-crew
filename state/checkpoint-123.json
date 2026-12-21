@@ -1,23 +1,19 @@
 {
-  "workflowRunId": "workflow_run_be1a9f53-ea19-40f9-8465-0593315bbeae",
+  "workflowRunId": "workflow_run_2999546b-4238-4034-b5db-cb92796ee1a3",
   "checkpoint": {
-    "id": "workflow_checkpoint_4288422d-944a-43e1-a9cc-5ac481a61af2",
-    "phase": "finished",
-    "superstep": 2,
-    "createdAt": "2026-12-21T00:32:24.383Z",
+    "id": "workflow_checkpoint_509be196-a6ef-40bc-ace7-e90f69e5adef",
+    "phase": "failed",
+    "superstep": 1,
+    "createdAt": "2026-12-21T06:58:02.545Z",
     "completedNodeIds": [
-      "input",
-      "triage",
-      "final"
+      "input"
     ],
     "scheduledNodeIds": [
       "input",
-      "triage",
-      "final"
+      "triage"
     ],
     "matchedEdgeIds": [
-      "input-triage",
-      "triage-final"
+      "input-triage"
     ],
     "nextNodeIds": [],
     "state": {
@@ -27,35 +23,7 @@
       "nodes": {
         "input": {
           "number": 123
-        },
-        "triage": {
-          "id": "run_29988520-ff03-4e87-a07c-424a1563abee",
-          "agentId": "triage",
-          "sessionId": "session_8efc5dd8-f333-401f-89b1-250cddb37b2b",
-          "traceId": "trace_1dd1e8f7-13f9-4880-81e4-c975ac2ed507",
-          "content": "Recorded.",
-          "toolResults": [
-            {
-              "id": "call_123",
-              "name": "record_triage",
-              "ok": true,
-              "content": {
-                "recorded": true,
-                "number": 123,
-                "label": "bug",
-                "priority": "P1",
-                "note": "P1 bug: Upgrade requests to 2.x throws on import (2)",
-                "at": "2026-12-21T00:32:24.380Z"
-              },
-              "metadata": {
-                "durationMs": 0
-              }
-            }
-          ],
-          "learningItems": 1,
-          "memoriesWritten": 0
-        },
-        "final": "Recorded."
+        }
       },
       "steps": [
         {
@@ -63,8 +31,8 @@
           "kind": "input",
           "status": "succeeded",
           "superstep": 0,
-          "startedAt": "2026-12-21T00:32:24.377Z",
-          "endedAt": "2026-12-21T00:32:24.377Z",
+          "startedAt": "2026-12-21T06:57:50.441Z",
+          "endedAt": "2026-12-21T06:57:50.441Z",
           "input": {
             "number": 123
           },
@@ -75,50 +43,12 @@
         {
           "nodeId": "triage",
           "kind": "agent",
-          "status": "succeeded",
+          "status": "failed",
           "superstep": 1,
-          "startedAt": "2026-12-21T00:32:24.378Z",
-          "endedAt": "2026-12-21T00:32:24.383Z",
+          "startedAt": "2026-12-21T06:57:50.441Z",
+          "endedAt": "2026-12-21T06:58:02.544Z",
           "input": "Issue #123: Upgrade requests to 2.x throws on import (2)\nReported by: dev\nBody: After upgrading, `import x from 'pkg'` fails with ERR_REQUIRE_ESM. The 1.x version worked.",
-          "output": {
-            "id": "run_29988520-ff03-4e87-a07c-424a1563abee",
-            "agentId": "triage",
-            "sessionId": "session_8efc5dd8-f333-401f-89b1-250cddb37b2b",
-            "traceId": "trace_1dd1e8f7-13f9-4880-81e4-c975ac2ed507",
-            "content": "Recorded.",
-            "toolResults": [
-              {
-                "id": "call_123",
-                "name": "record_triage",
-                "ok": true,
-                "content": {
-                  "recorded": true,
-                  "number": 123,
-                  "label": "bug",
-                  "priority": "P1",
-                  "note": "P1 bug: Upgrade requests to 2.x throws on import (2)",
-                  "at": "2026-12-21T00:32:24.380Z"
-                },
-                "metadata": {
-                  "durationMs": 0
-                }
-              }
-            ],
-            "learningItems": 1,
-            "memoriesWritten": 0
-          },
-          "runtimeRunId": "run_29988520-ff03-4e87-a07c-424a1563abee",
-          "runtimeTraceId": "trace_1dd1e8f7-13f9-4880-81e4-c975ac2ed507"
-        },
-        {
-          "nodeId": "final",
-          "kind": "output",
-          "status": "succeeded",
-          "superstep": 2,
-          "startedAt": "2026-12-21T00:32:24.383Z",
-          "endedAt": "2026-12-21T00:32:24.383Z",
-          "input": "Recorded.",
-          "output": "Recorded."
+          "error": "Model provider crew-model failed: 429 {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit\",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"50\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1797897600000\"},\"limit_source\":\"openrouter_free_tier_daily\",\"remedy_hint\":\"Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.\",\"provider_name\":null}},\"user_id\":\"user_3Ld5jt3R12XKsGffMdU2hjgO13y\"}"
         }
       ]
     },

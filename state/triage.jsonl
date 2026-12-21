@@ -1,40 +1,15 @@
-{"number":101,"label":"bug","priority":"P2","note":"P2 bug: Sync stops after a network drop (1)","at":"2026-12-21T00:32:23.880Z"}
-{"number":102,"label":"docs","priority":"P3","note":"P3 docs: Typo in the setup README (1)","at":"2026-12-21T00:32:24.044Z"}
-{"number":103,"label":"bug","priority":"P1","note":"P1 bug: Upgrade requests to 2.x throws on import (1)","at":"2026-12-21T00:32:24.088Z"}
-{"number":104,"label":"bug","priority":"P2","note":"P2 bug: Export to CSV loses the last row (1)","at":"2026-12-21T00:32:24.133Z"}
-{"number":105,"label":"security","priority":"P0","note":"P0 security: API key printed in the error page (1)","at":"2026-12-21T00:32:24.157Z"}
-{"number":106,"label":"bug","priority":"P1","note":"P1 bug: Flaky test: cart total (1)","at":"2026-12-21T00:32:24.174Z"}
-{"number":107,"label":"performance","priority":"P2","note":"P2 performance: Login page takes 12 seconds (1)","at":"2026-12-21T00:32:24.185Z"}
-{"number":108,"label":"security","priority":"P0","note":"P0 security: How do I rotate the webhook secret? (1)","at":"2026-12-21T00:32:24.197Z"}
-{"number":109,"label":"bug","priority":"P2","note":"P2 bug: Dark mode text is unreadable (1)","at":"2026-12-21T00:32:24.210Z"}
-{"number":110,"label":"bug","priority":"P2","note":"P2 bug: Cron job silently skipped on DST change (1)","at":"2026-12-21T00:32:24.222Z"}
-{"number":111,"label":"performance","priority":"P2","note":"P2 performance: Memory grows until the process is killed (1)","at":"2026-12-21T00:32:24.238Z"}
-{"number":112,"label":"docs","priority":"P3","note":"P3 docs: Docs example uses a removed flag (1)","at":"2026-12-21T00:32:24.249Z"}
-{"number":113,"label":"bug","priority":"P0","note":"P0 bug: Data loss when two tabs edit the same note (1)","at":"2026-12-21T00:32:24.258Z"}
-{"number":114,"label":"tests","priority":"P2","note":"P2 tests: Intermittent 502 from the search endpoint (1)","at":"2026-12-21T00:32:24.272Z"}
-{"number":115,"label":"question","priority":"P3","note":"P3 question: Add a question: does it work offline? (1)","at":"2026-12-21T00:32:24.285Z"}
-{"number":116,"label":"deps","priority":"P2","note":"P2 deps: Dependency pinned to a version with a CVE (1)","at":"2026-12-21T00:32:24.296Z"}
-{"number":117,"label":"bug","priority":"P1","note":"P1 bug: Copy button copies the wrong field (1)","at":"2026-12-21T00:32:24.317Z"}
-{"number":118,"label":"performance","priority":"P2","note":"P2 performance: Test suite times out in CI only (1)","at":"2026-12-21T00:32:24.327Z"}
-{"number":119,"label":"docs","priority":"P3","note":"P3 docs: Typo: 'recieve' in the confirmation email (1)","at":"2026-12-21T00:32:24.337Z"}
-{"number":120,"label":"performance","priority":"P2","note":"P2 performance: Slow query on the reports page (1)","at":"2026-12-21T00:32:24.347Z"}
-{"number":121,"label":"bug","priority":"P2","note":"P2 bug: Sync stops after a network drop (2)","at":"2026-12-21T00:32:24.358Z"}
-{"number":122,"label":"docs","priority":"P3","note":"P3 docs: Typo in the setup README (2)","at":"2026-12-21T00:32:24.370Z"}
-{"number":123,"label":"bug","priority":"P1","note":"P1 bug: Upgrade requests to 2.x throws on import (2)","at":"2026-12-21T00:32:24.380Z"}
-{"number":124,"label":"bug","priority":"P2","note":"P2 bug: Export to CSV loses the last row (2)","at":"2026-12-21T00:32:24.387Z"}
-{"number":125,"label":"security","priority":"P0","note":"P0 security: API key printed in the error page (2)","at":"2026-12-21T00:32:24.398Z"}
-{"number":126,"label":"bug","priority":"P1","note":"P1 bug: Flaky test: cart total (2)","at":"2026-12-21T00:32:24.408Z"}
-{"number":127,"label":"performance","priority":"P2","note":"P2 performance: Login page takes 12 seconds (2)","at":"2026-12-21T00:32:24.416Z"}
-{"number":128,"label":"security","priority":"P0","note":"P0 security: How do I rotate the webhook secret? (2)","at":"2026-12-21T00:32:24.425Z"}
-{"number":129,"label":"bug","priority":"P2","note":"P2 bug: Dark mode text is unreadable (2)","at":"2026-12-21T00:32:24.434Z"}
-{"number":130,"label":"bug","priority":"P2","note":"P2 bug: Cron job silently skipped on DST change (2)","at":"2026-12-21T00:32:24.444Z"}
-{"number":131,"label":"performance","priority":"P2","note":"P2 performance: Memory grows until the process is killed (2)","at":"2026-12-21T00:32:24.451Z"}
-{"number":132,"label":"docs","priority":"P3","note":"P3 docs: Docs example uses a removed flag (2)","at":"2026-12-21T00:32:24.460Z"}
-{"number":133,"label":"bug","priority":"P0","note":"P0 bug: Data loss when two tabs edit the same note (2)","at":"2026-12-21T00:32:24.472Z"}
-{"number":134,"label":"tests","priority":"P2","note":"P2 tests: Intermittent 502 from the search endpoint (2)","at":"2026-12-21T00:32:24.480Z"}
-{"number":135,"label":"question","priority":"P3","note":"P3 question: Add a question: does it work offline? (2)","at":"2026-12-21T00:32:24.489Z"}
-{"number":136,"label":"deps","priority":"P2","note":"P2 deps: Dependency pinned to a version with a CVE (2)","at":"2026-12-21T00:32:24.497Z"}
-{"number":137,"label":"bug","priority":"P1","note":"P1 bug: Copy button copies the wrong field (2)","at":"2026-12-21T00:32:24.505Z"}
-{"number":138,"label":"performance","priority":"P2","note":"P2 performance: Test suite times out in CI only (2)","at":"2026-12-21T00:32:24.514Z"}
-{"number":139,"label":"docs","priority":"P3","note":"P3 docs: Typo: 'recieve' in the confirmation email (2)","at":"2026-12-21T00:32:24.522Z"}
-{"number":140,"label":"performance","priority":"P2","note":"P2 performance: Slow query on the reports page (2)","at":"2026-12-21T00:32:24.533Z"}
+{"number":101,"label":"bug","priority":"P1","note":"Sync does not resume after laptop sleep/wake, requiring app restart.","at":"2026-12-21T04:39:15.649Z"}
+{"number":102,"label":"docs","priority":"P3","note":"README typo: step 3 shows `npm run start` while the script is `npm start`.","at":"2026-12-21T04:51:17.892Z"}
+{"number":103,"label":"bug","priority":"P1","note":"Importing from pkg fails with ERR_REQUIRE_ESM after upgrading to 2.x","at":"2026-12-21T05:52:12.650Z"}
+{"number":104,"label":"bug","priority":"P1","note":"Export to CSV is missing the last row when more than 10 rows are present.","at":"2026-12-21T05:53:21.874Z"}
+{"number":105,"label":"security","priority":"P0","note":"API key exposed in error pages due to full Authorization header display.","at":"2026-12-21T06:51:39.378Z"}
+{"number":106,"label":"bug","priority":"P2","note":"Flaky cart total test fails intermittently on rounding, needs rounding logic fix.","at":"2026-12-21T06:52:49.292Z"}
+{"number":107,"label":"performance","priority":"P2","note":"Login page load time of 12 seconds on cold cache is a performance regression.","at":"2026-12-21T06:54:09.235Z"}
+{"number":108,"label":"question","priority":"P3","note":"User asks how to rotate the webhook secret without downtime.","at":"2026-12-21T06:55:13.748Z"}
+{"number":109,"label":"bug","priority":"P2","note":"Dark mode secondary text has insufficient contrast, making it unreadable.","at":"2026-12-21T06:55:28.817Z"}
+{"number":110,"label":"bug","priority":"P2","note":"Cron job scheduled at 02:30 was silently skipped on the day the clocks moved for DST.","at":"2026-12-21T06:55:35.190Z"}
+{"number":111,"label":"bug","priority":"P1","note":"Worker memory leaks, causing OOM after several hours.","at":"2026-12-21T06:55:42.549Z"}
+{"number":112,"label":"docs","priority":"P3","note":"The documentation example references the removed --legacy flag.","at":"2026-12-21T06:55:56.837Z"}
+{"number":113,"label":"bug","priority":"P0","note":"Second tab overwrites unsaved changes in first tab, causing data loss.","at":"2026-12-21T06:56:00.615Z"}
+{"number":114,"label":"bug","priority":"P1","note":"Issue #114: intermittent 502 errors from the search proxy, affecting roughly 1 in 20 requests.","at":"2026-12-21T06:56:10.484Z"}
+{"number":115,"label":"question","priority":"P3","note":"User asks whether the app can function offline.","at":"2026-12-21T06:56:15.166Z"}

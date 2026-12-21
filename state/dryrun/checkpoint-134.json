@@ -1,0 +1,127 @@
+{
+  "workflowRunId": "workflow_run_eb546e11-12f4-43ac-8884-240bbc927315",
+  "checkpoint": {
+    "id": "workflow_checkpoint_6d5603ab-aeab-469e-aa93-293d534b2de3",
+    "phase": "finished",
+    "superstep": 2,
+    "createdAt": "2026-12-21T00:32:24.483Z",
+    "completedNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "scheduledNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "matchedEdgeIds": [
+      "input-triage",
+      "triage-final"
+    ],
+    "nextNodeIds": [],
+    "state": {
+      "input": {
+        "number": 134
+      },
+      "nodes": {
+        "input": {
+          "number": 134
+        },
+        "triage": {
+          "id": "run_a70028c9-247e-4ea6-9207-343cfa4ac7e9",
+          "agentId": "triage",
+          "sessionId": "session_d471b5dd-d1d4-4d4e-987d-df05329416c5",
+          "traceId": "trace_d419e9b1-39b3-42e9-82d5-e86e02909983",
+          "content": "Recorded.",
+          "toolResults": [
+            {
+              "id": "call_134",
+              "name": "record_triage",
+              "ok": true,
+              "content": {
+                "recorded": true,
+                "number": 134,
+                "label": "tests",
+                "priority": "P2",
+                "note": "P2 tests: Intermittent 502 from the search endpoint (2)",
+                "at": "2026-12-21T00:32:24.480Z"
+              },
+              "metadata": {
+                "durationMs": 0
+              }
+            }
+          ],
+          "learningItems": 1,
+          "memoriesWritten": 0
+        },
+        "final": "Recorded."
+      },
+      "steps": [
+        {
+          "nodeId": "input",
+          "kind": "input",
+          "status": "succeeded",
+          "superstep": 0,
+          "startedAt": "2026-12-21T00:32:24.477Z",
+          "endedAt": "2026-12-21T00:32:24.477Z",
+          "input": {
+            "number": 134
+          },
+          "output": {
+            "number": 134
+          }
+        },
+        {
+          "nodeId": "triage",
+          "kind": "agent",
+          "status": "succeeded",
+          "superstep": 1,
+          "startedAt": "2026-12-21T00:32:24.478Z",
+          "endedAt": "2026-12-21T00:32:24.483Z",
+          "input": "Issue #134: Intermittent 502 from the search endpoint (2)\nReported by: sre\nBody: About one search in twenty returns 502 from the proxy.",
+          "output": {
+            "id": "run_a70028c9-247e-4ea6-9207-343cfa4ac7e9",
+            "agentId": "triage",
+            "sessionId": "session_d471b5dd-d1d4-4d4e-987d-df05329416c5",
+            "traceId": "trace_d419e9b1-39b3-42e9-82d5-e86e02909983",
+            "content": "Recorded.",
+            "toolResults": [
+              {
+                "id": "call_134",
+                "name": "record_triage",
+                "ok": true,
+                "content": {
+                  "recorded": true,
+                  "number": 134,
+                  "label": "tests",
+                  "priority": "P2",
+                  "note": "P2 tests: Intermittent 502 from the search endpoint (2)",
+                  "at": "2026-12-21T00:32:24.480Z"
+                },
+                "metadata": {
+                  "durationMs": 0
+                }
+              }
+            ],
+            "learningItems": 1,
+            "memoriesWritten": 0
+          },
+          "runtimeRunId": "run_a70028c9-247e-4ea6-9207-343cfa4ac7e9",
+          "runtimeTraceId": "trace_d419e9b1-39b3-42e9-82d5-e86e02909983"
+        },
+        {
+          "nodeId": "final",
+          "kind": "output",
+          "status": "succeeded",
+          "superstep": 2,
+          "startedAt": "2026-12-21T00:32:24.483Z",
+          "endedAt": "2026-12-21T00:32:24.483Z",
+          "input": "Recorded.",
+          "output": "Recorded."
+        }
+      ]
+    },
+    "graphFingerprint": "a5911aff7442cb1ed8d8abe6c503b83c625fbf1715cfd45ced2f902e0bb8313b"
+  }
+}

@@ -1,23 +1,19 @@
 {
-  "workflowRunId": "workflow_run_52cd8f06-6dbf-44e7-8e87-d45079710469",
+  "workflowRunId": "workflow_run_2453d022-6241-43c4-b25a-10f19a9bc1bc",
   "checkpoint": {
-    "id": "workflow_checkpoint_3a7c05f3-23cd-4de1-adc0-3d667658864a",
-    "phase": "finished",
-    "superstep": 2,
-    "createdAt": "2026-12-21T00:32:24.322Z",
+    "id": "workflow_checkpoint_24b0eeaa-634f-4a33-8e10-f27e98814b70",
+    "phase": "failed",
+    "superstep": 1,
+    "createdAt": "2026-12-21T06:56:45.494Z",
     "completedNodeIds": [
-      "input",
-      "triage",
-      "final"
+      "input"
     ],
     "scheduledNodeIds": [
       "input",
-      "triage",
-      "final"
+      "triage"
     ],
     "matchedEdgeIds": [
-      "input-triage",
-      "triage-final"
+      "input-triage"
     ],
     "nextNodeIds": [],
     "state": {
@@ -27,35 +23,7 @@
       "nodes": {
         "input": {
           "number": 117
-        },
-        "triage": {
-          "id": "run_56d414aa-ca20-45b0-a553-487f4de336f6",
-          "agentId": "triage",
-          "sessionId": "session_128981ca-afb0-43ed-8516-5d6d77421b6f",
-          "traceId": "trace_eca0a880-7f5f-4fd4-a175-11c88b6624f2",
-          "content": "Recorded.",
-          "toolResults": [
-            {
-              "id": "call_117",
-              "name": "record_triage",
-              "ok": true,
-              "content": {
-                "recorded": true,
-                "number": 117,
-                "label": "bug",
-                "priority": "P1",
-                "note": "P1 bug: Copy button copies the wrong field (1)",
-                "at": "2026-12-21T00:32:24.317Z"
-              },
-              "metadata": {
-                "durationMs": 0
-              }
-            }
-          ],
-          "learningItems": 1,
-          "memoriesWritten": 0
-        },
-        "final": "Recorded."
+        }
       },
       "steps": [
         {
@@ -63,8 +31,8 @@
           "kind": "input",
           "status": "succeeded",
           "superstep": 0,
-          "startedAt": "2026-12-21T00:32:24.306Z",
-          "endedAt": "2026-12-21T00:32:24.308Z",
+          "startedAt": "2026-12-21T06:56:34.302Z",
+          "endedAt": "2026-12-21T06:56:34.302Z",
           "input": {
             "number": 117
           },
@@ -75,50 +43,12 @@
         {
           "nodeId": "triage",
           "kind": "agent",
-          "status": "succeeded",
+          "status": "failed",
           "superstep": 1,
-          "startedAt": "2026-12-21T00:32:24.308Z",
-          "endedAt": "2026-12-21T00:32:24.321Z",
+          "startedAt": "2026-12-21T06:56:34.303Z",
+          "endedAt": "2026-12-21T06:56:45.494Z",
           "input": "Issue #117: Copy button copies the wrong field (1)\nReported by: support\nBody: On the invoice page the copy button copies the invoice number instead of the amount.",
-          "output": {
-            "id": "run_56d414aa-ca20-45b0-a553-487f4de336f6",
-            "agentId": "triage",
-            "sessionId": "session_128981ca-afb0-43ed-8516-5d6d77421b6f",
-            "traceId": "trace_eca0a880-7f5f-4fd4-a175-11c88b6624f2",
-            "content": "Recorded.",
-            "toolResults": [
-              {
-                "id": "call_117",
-                "name": "record_triage",
-                "ok": true,
-                "content": {
-                  "recorded": true,
-                  "number": 117,
-                  "label": "bug",
-                  "priority": "P1",
-                  "note": "P1 bug: Copy button copies the wrong field (1)",
-                  "at": "2026-12-21T00:32:24.317Z"
-                },
-                "metadata": {
-                  "durationMs": 0
-                }
-              }
-            ],
-            "learningItems": 1,
-            "memoriesWritten": 0
-          },
-          "runtimeRunId": "run_56d414aa-ca20-45b0-a553-487f4de336f6",
-          "runtimeTraceId": "trace_eca0a880-7f5f-4fd4-a175-11c88b6624f2"
-        },
-        {
-          "nodeId": "final",
-          "kind": "output",
-          "status": "succeeded",
-          "superstep": 2,
-          "startedAt": "2026-12-21T00:32:24.322Z",
-          "endedAt": "2026-12-21T00:32:24.322Z",
-          "input": "Recorded.",
-          "output": "Recorded."
+          "error": "Model provider crew-model failed: 429 {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit\",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"50\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1797897600000\"},\"limit_source\":\"openrouter_free_tier_daily\",\"remedy_hint\":\"Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.\",\"provider_name\":null}},\"user_id\":\"user_3Ld5jt3R12XKsGffMdU2hjgO13y\"}"
         }
       ]
     },

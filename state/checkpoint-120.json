@@ -1,23 +1,19 @@
 {
-  "workflowRunId": "workflow_run_56c5db88-f219-4241-b565-360cc4bbdfc6",
+  "workflowRunId": "workflow_run_ed04fe93-8c3e-46c3-8839-a2e840d435a5",
   "checkpoint": {
-    "id": "workflow_checkpoint_e497e6e6-115b-4e62-9a1e-6493a8ba99ac",
-    "phase": "finished",
-    "superstep": 2,
-    "createdAt": "2026-12-21T00:32:24.353Z",
+    "id": "workflow_checkpoint_6074c5ad-b9ca-4484-ab92-231bea7cfb36",
+    "phase": "failed",
+    "superstep": 1,
+    "createdAt": "2026-12-21T06:57:30.096Z",
     "completedNodeIds": [
-      "input",
-      "triage",
-      "final"
+      "input"
     ],
     "scheduledNodeIds": [
       "input",
-      "triage",
-      "final"
+      "triage"
     ],
     "matchedEdgeIds": [
-      "input-triage",
-      "triage-final"
+      "input-triage"
     ],
     "nextNodeIds": [],
     "state": {
@@ -27,35 +23,7 @@
       "nodes": {
         "input": {
           "number": 120
-        },
-        "triage": {
-          "id": "run_008af532-6f86-48b8-8c94-9075f067711f",
-          "agentId": "triage",
-          "sessionId": "session_0ec755cd-613f-4064-ac75-f91fec1ef0a9",
-          "traceId": "trace_9432b67f-472c-4817-9c28-623c4e8575f8",
-          "content": "Recorded.",
-          "toolResults": [
-            {
-              "id": "call_120",
-              "name": "record_triage",
-              "ok": true,
-              "content": {
-                "recorded": true,
-                "number": 120,
-                "label": "performance",
-                "priority": "P2",
-                "note": "P2 performance: Slow query on the reports page (1)",
-                "at": "2026-12-21T00:32:24.347Z"
-              },
-              "metadata": {
-                "durationMs": 0
-              }
-            }
-          ],
-          "learningItems": 1,
-          "memoriesWritten": 0
-        },
-        "final": "Recorded."
+        }
       },
       "steps": [
         {
@@ -63,8 +31,8 @@
           "kind": "input",
           "status": "succeeded",
           "superstep": 0,
-          "startedAt": "2026-12-21T00:32:24.341Z",
-          "endedAt": "2026-12-21T00:32:24.341Z",
+          "startedAt": "2026-12-21T06:57:17.880Z",
+          "endedAt": "2026-12-21T06:57:17.880Z",
           "input": {
             "number": 120
           },
@@ -75,50 +43,12 @@
         {
           "nodeId": "triage",
           "kind": "agent",
-          "status": "succeeded",
+          "status": "failed",
           "superstep": 1,
-          "startedAt": "2026-12-21T00:32:24.341Z",
-          "endedAt": "2026-12-21T00:32:24.351Z",
+          "startedAt": "2026-12-21T06:57:17.880Z",
+          "endedAt": "2026-12-21T06:57:30.095Z",
           "input": "Issue #120: Slow query on the reports page (1)\nReported by: analyst\nBody: The monthly report page takes 30 seconds when there are more than 5k rows.",
-          "output": {
-            "id": "run_008af532-6f86-48b8-8c94-9075f067711f",
-            "agentId": "triage",
-            "sessionId": "session_0ec755cd-613f-4064-ac75-f91fec1ef0a9",
-            "traceId": "trace_9432b67f-472c-4817-9c28-623c4e8575f8",
-            "content": "Recorded.",
-            "toolResults": [
-              {
-                "id": "call_120",
-                "name": "record_triage",
-                "ok": true,
-                "content": {
-                  "recorded": true,
-                  "number": 120,
-                  "label": "performance",
-                  "priority": "P2",
-                  "note": "P2 performance: Slow query on the reports page (1)",
-                  "at": "2026-12-21T00:32:24.347Z"
-                },
-                "metadata": {
-                  "durationMs": 0
-                }
-              }
-            ],
-            "learningItems": 1,
-            "memoriesWritten": 0
-          },
-          "runtimeRunId": "run_008af532-6f86-48b8-8c94-9075f067711f",
-          "runtimeTraceId": "trace_9432b67f-472c-4817-9c28-623c4e8575f8"
-        },
-        {
-          "nodeId": "final",
-          "kind": "output",
-          "status": "succeeded",
-          "superstep": 2,
-          "startedAt": "2026-12-21T00:32:24.352Z",
-          "endedAt": "2026-12-21T00:32:24.352Z",
-          "input": "Recorded.",
-          "output": "Recorded."
+          "error": "Model provider crew-model failed: 429 {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit\",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"50\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1797897600000\"},\"limit_source\":\"openrouter_free_tier_daily\",\"remedy_hint\":\"Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.\",\"provider_name\":null}},\"user_id\":\"user_3Ld5jt3R12XKsGffMdU2hjgO13y\"}"
         }
       ]
     },

@@ -1,0 +1,127 @@
+{
+  "workflowRunId": "workflow_run_4b078397-461e-4d38-b398-72ff7dac4bdf",
+  "checkpoint": {
+    "id": "workflow_checkpoint_26c2ac8c-b335-423f-a3ff-f5790856466e",
+    "phase": "finished",
+    "superstep": 2,
+    "createdAt": "2026-12-21T00:32:24.203Z",
+    "completedNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "scheduledNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "matchedEdgeIds": [
+      "input-triage",
+      "triage-final"
+    ],
+    "nextNodeIds": [],
+    "state": {
+      "input": {
+        "number": 108
+      },
+      "nodes": {
+        "input": {
+          "number": 108
+        },
+        "triage": {
+          "id": "run_ddd217d6-d783-4fae-a4c8-dd41cd563b63",
+          "agentId": "triage",
+          "sessionId": "session_dc7245e3-5870-4a38-b507-595850ba6ff4",
+          "traceId": "trace_886402a1-ae22-4083-b5ef-8ccff35632f6",
+          "content": "Recorded.",
+          "toolResults": [
+            {
+              "id": "call_108",
+              "name": "record_triage",
+              "ok": true,
+              "content": {
+                "recorded": true,
+                "number": 108,
+                "label": "security",
+                "priority": "P0",
+                "note": "P0 security: How do I rotate the webhook secret? (1)",
+                "at": "2026-12-21T00:32:24.197Z"
+              },
+              "metadata": {
+                "durationMs": 0
+              }
+            }
+          ],
+          "learningItems": 1,
+          "memoriesWritten": 0
+        },
+        "final": "Recorded."
+      },
+      "steps": [
+        {
+          "nodeId": "input",
+          "kind": "input",
+          "status": "succeeded",
+          "superstep": 0,
+          "startedAt": "2026-12-21T00:32:24.193Z",
+          "endedAt": "2026-12-21T00:32:24.193Z",
+          "input": {
+            "number": 108
+          },
+          "output": {
+            "number": 108
+          }
+        },
+        {
+          "nodeId": "triage",
+          "kind": "agent",
+          "status": "succeeded",
+          "superstep": 1,
+          "startedAt": "2026-12-21T00:32:24.194Z",
+          "endedAt": "2026-12-21T00:32:24.203Z",
+          "input": "Issue #108: How do I rotate the webhook secret? (1)\nReported by: integrator\nBody: Question: is there a supported way to rotate the secret without downtime?",
+          "output": {
+            "id": "run_ddd217d6-d783-4fae-a4c8-dd41cd563b63",
+            "agentId": "triage",
+            "sessionId": "session_dc7245e3-5870-4a38-b507-595850ba6ff4",
+            "traceId": "trace_886402a1-ae22-4083-b5ef-8ccff35632f6",
+            "content": "Recorded.",
+            "toolResults": [
+              {
+                "id": "call_108",
+                "name": "record_triage",
+                "ok": true,
+                "content": {
+                  "recorded": true,
+                  "number": 108,
+                  "label": "security",
+                  "priority": "P0",
+                  "note": "P0 security: How do I rotate the webhook secret? (1)",
+                  "at": "2026-12-21T00:32:24.197Z"
+                },
+                "metadata": {
+                  "durationMs": 0
+                }
+              }
+            ],
+            "learningItems": 1,
+            "memoriesWritten": 0
+          },
+          "runtimeRunId": "run_ddd217d6-d783-4fae-a4c8-dd41cd563b63",
+          "runtimeTraceId": "trace_886402a1-ae22-4083-b5ef-8ccff35632f6"
+        },
+        {
+          "nodeId": "final",
+          "kind": "output",
+          "status": "succeeded",
+          "superstep": 2,
+          "startedAt": "2026-12-21T00:32:24.203Z",
+          "endedAt": "2026-12-21T00:32:24.203Z",
+          "input": "Recorded.",
+          "output": "Recorded."
+        }
+      ]
+    },
+    "graphFingerprint": "8d277e5b8045627dfa216b59af55214bad71fd262809ebcf2856f50a1a8647a6"
+  }
+}

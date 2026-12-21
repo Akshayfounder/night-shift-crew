@@ -1,23 +1,19 @@
 {
-  "workflowRunId": "workflow_run_e7eddde6-6e99-48b1-9764-0cc96d2d3e34",
+  "workflowRunId": "workflow_run_401e7985-ab69-4c52-850d-79924b888a79",
   "checkpoint": {
-    "id": "workflow_checkpoint_0259abb8-1804-45b2-9a85-2384e5aae1ab",
-    "phase": "finished",
-    "superstep": 2,
-    "createdAt": "2026-12-21T00:32:24.475Z",
+    "id": "workflow_checkpoint_ec4e9153-cc0b-407d-bd27-305b6acd4842",
+    "phase": "failed",
+    "superstep": 1,
+    "createdAt": "2026-12-21T07:00:08.632Z",
     "completedNodeIds": [
-      "input",
-      "triage",
-      "final"
+      "input"
     ],
     "scheduledNodeIds": [
       "input",
-      "triage",
-      "final"
+      "triage"
     ],
     "matchedEdgeIds": [
-      "input-triage",
-      "triage-final"
+      "input-triage"
     ],
     "nextNodeIds": [],
     "state": {
@@ -27,35 +23,7 @@
       "nodes": {
         "input": {
           "number": 133
-        },
-        "triage": {
-          "id": "run_83c886da-b381-4a92-9406-32286eaf9673",
-          "agentId": "triage",
-          "sessionId": "session_503fdb6c-59a7-4256-848b-442f8d6b8b8c",
-          "traceId": "trace_7408565a-e34c-4aea-af16-64ac9a2bc3a2",
-          "content": "Recorded.",
-          "toolResults": [
-            {
-              "id": "call_133",
-              "name": "record_triage",
-              "ok": true,
-              "content": {
-                "recorded": true,
-                "number": 133,
-                "label": "bug",
-                "priority": "P0",
-                "note": "P0 bug: Data loss when two tabs edit the same note (2)",
-                "at": "2026-12-21T00:32:24.472Z"
-              },
-              "metadata": {
-                "durationMs": 0
-              }
-            }
-          ],
-          "learningItems": 1,
-          "memoriesWritten": 0
-        },
-        "final": "Recorded."
+        }
       },
       "steps": [
         {
@@ -63,8 +31,8 @@
           "kind": "input",
           "status": "succeeded",
           "superstep": 0,
-          "startedAt": "2026-12-21T00:32:24.468Z",
-          "endedAt": "2026-12-21T00:32:24.468Z",
+          "startedAt": "2026-12-21T06:59:59.469Z",
+          "endedAt": "2026-12-21T06:59:59.469Z",
           "input": {
             "number": 133
           },
@@ -75,50 +43,12 @@
         {
           "nodeId": "triage",
           "kind": "agent",
-          "status": "succeeded",
+          "status": "failed",
           "superstep": 1,
-          "startedAt": "2026-12-21T00:32:24.468Z",
-          "endedAt": "2026-12-21T00:32:24.475Z",
+          "startedAt": "2026-12-21T06:59:59.470Z",
+          "endedAt": "2026-12-21T07:00:08.632Z",
           "input": "Issue #133: Data loss when two tabs edit the same note (2)\nReported by: user\nBody: The second tab overwrites the first without a warning.",
-          "output": {
-            "id": "run_83c886da-b381-4a92-9406-32286eaf9673",
-            "agentId": "triage",
-            "sessionId": "session_503fdb6c-59a7-4256-848b-442f8d6b8b8c",
-            "traceId": "trace_7408565a-e34c-4aea-af16-64ac9a2bc3a2",
-            "content": "Recorded.",
-            "toolResults": [
-              {
-                "id": "call_133",
-                "name": "record_triage",
-                "ok": true,
-                "content": {
-                  "recorded": true,
-                  "number": 133,
-                  "label": "bug",
-                  "priority": "P0",
-                  "note": "P0 bug: Data loss when two tabs edit the same note (2)",
-                  "at": "2026-12-21T00:32:24.472Z"
-                },
-                "metadata": {
-                  "durationMs": 0
-                }
-              }
-            ],
-            "learningItems": 1,
-            "memoriesWritten": 0
-          },
-          "runtimeRunId": "run_83c886da-b381-4a92-9406-32286eaf9673",
-          "runtimeTraceId": "trace_7408565a-e34c-4aea-af16-64ac9a2bc3a2"
-        },
-        {
-          "nodeId": "final",
-          "kind": "output",
-          "status": "succeeded",
-          "superstep": 2,
-          "startedAt": "2026-12-21T00:32:24.475Z",
-          "endedAt": "2026-12-21T00:32:24.475Z",
-          "input": "Recorded.",
-          "output": "Recorded."
+          "error": "Model provider crew-model failed: 429 {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit\",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"50\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1797897600000\"},\"limit_source\":\"openrouter_free_tier_daily\",\"remedy_hint\":\"Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.\",\"provider_name\":null}},\"user_id\":\"user_3Ld5jt3R12XKsGffMdU2hjgO13y\"}"
         }
       ]
     },

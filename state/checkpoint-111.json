@@ -1,10 +1,10 @@
 {
-  "workflowRunId": "workflow_run_2bdad2fe-90ee-4e87-a19d-64925674937e",
+  "workflowRunId": "workflow_run_66549078-e009-42d6-8e0b-ea11686a1037",
   "checkpoint": {
-    "id": "workflow_checkpoint_d28a824e-d354-40d4-a1ba-c16f7097020d",
+    "id": "workflow_checkpoint_31ee30e0-4bb3-47a5-9801-03cf48706896",
     "phase": "finished",
     "superstep": 2,
-    "createdAt": "2026-12-21T00:32:24.243Z",
+    "createdAt": "2026-12-21T06:55:51.411Z",
     "completedNodeIds": [
       "input",
       "triage",
@@ -29,33 +29,46 @@
           "number": 111
         },
         "triage": {
-          "id": "run_9d37fb2f-b9e7-454f-91b8-fbed2281d50a",
+          "id": "run_296e3112-7523-4f52-8b9e-33b91192bc93",
           "agentId": "triage",
-          "sessionId": "session_989cfeac-29da-429c-a35e-f4f378c5da7b",
-          "traceId": "trace_81ac140e-c077-44d8-a8f8-07c951432ff7",
-          "content": "Recorded.",
+          "sessionId": "session_701b838d-a622-4627-aea5-e2b701be1afd",
+          "traceId": "trace_d6bba744-2ee7-4634-bd64-fefc7e7196fe",
+          "content": "Already triaged: #111 bug P1.",
           "toolResults": [
             {
-              "id": "call_111",
+              "id": "call-b6080f28-7de6-4c05-86e2-4c25588327b7",
               "name": "record_triage",
               "ok": true,
               "content": {
                 "recorded": true,
                 "number": 111,
-                "label": "performance",
-                "priority": "P2",
-                "note": "P2 performance: Memory grows until the process is killed (1)",
-                "at": "2026-12-21T00:32:24.238Z"
+                "label": "bug",
+                "priority": "P1",
+                "note": "Worker memory leaks, causing OOM after several hours.",
+                "at": "2026-12-21T06:55:42.549Z"
               },
               "metadata": {
-                "durationMs": 1
+                "durationMs": 0
+              }
+            },
+            {
+              "id": "call-515b4606-f771-4bfd-8872-0678be27a2e9",
+              "name": "record_triage",
+              "ok": true,
+              "content": {
+                "recorded": false,
+                "number": 111,
+                "reason": "already triaged"
+              },
+              "metadata": {
+                "durationMs": 0
               }
             }
           ],
-          "learningItems": 1,
+          "learningItems": 2,
           "memoriesWritten": 0
         },
-        "final": "Recorded."
+        "final": "Already triaged: #111 bug P1."
       },
       "steps": [
         {
@@ -63,8 +76,8 @@
           "kind": "input",
           "status": "succeeded",
           "superstep": 0,
-          "startedAt": "2026-12-21T00:32:24.232Z",
-          "endedAt": "2026-12-21T00:32:24.232Z",
+          "startedAt": "2026-12-21T06:55:37.978Z",
+          "endedAt": "2026-12-21T06:55:37.978Z",
           "input": {
             "number": 111
           },
@@ -77,48 +90,61 @@
           "kind": "agent",
           "status": "succeeded",
           "superstep": 1,
-          "startedAt": "2026-12-21T00:32:24.232Z",
-          "endedAt": "2026-12-21T00:32:24.242Z",
+          "startedAt": "2026-12-21T06:55:37.979Z",
+          "endedAt": "2026-12-21T06:55:51.410Z",
           "input": "Issue #111: Memory grows until the process is killed (1)\nReported by: sre\nBody: The worker's memory climbs about 200 MB an hour and then the OOM killer takes it.",
           "output": {
-            "id": "run_9d37fb2f-b9e7-454f-91b8-fbed2281d50a",
+            "id": "run_296e3112-7523-4f52-8b9e-33b91192bc93",
             "agentId": "triage",
-            "sessionId": "session_989cfeac-29da-429c-a35e-f4f378c5da7b",
-            "traceId": "trace_81ac140e-c077-44d8-a8f8-07c951432ff7",
-            "content": "Recorded.",
+            "sessionId": "session_701b838d-a622-4627-aea5-e2b701be1afd",
+            "traceId": "trace_d6bba744-2ee7-4634-bd64-fefc7e7196fe",
+            "content": "Already triaged: #111 bug P1.",
             "toolResults": [
               {
-                "id": "call_111",
+                "id": "call-b6080f28-7de6-4c05-86e2-4c25588327b7",
                 "name": "record_triage",
                 "ok": true,
                 "content": {
                   "recorded": true,
                   "number": 111,
-                  "label": "performance",
-                  "priority": "P2",
-                  "note": "P2 performance: Memory grows until the process is killed (1)",
-                  "at": "2026-12-21T00:32:24.238Z"
+                  "label": "bug",
+                  "priority": "P1",
+                  "note": "Worker memory leaks, causing OOM after several hours.",
+                  "at": "2026-12-21T06:55:42.549Z"
                 },
                 "metadata": {
-                  "durationMs": 1
+                  "durationMs": 0
+                }
+              },
+              {
+                "id": "call-515b4606-f771-4bfd-8872-0678be27a2e9",
+                "name": "record_triage",
+                "ok": true,
+                "content": {
+                  "recorded": false,
+                  "number": 111,
+                  "reason": "already triaged"
+                },
+                "metadata": {
+                  "durationMs": 0
                 }
               }
             ],
-            "learningItems": 1,
+            "learningItems": 2,
             "memoriesWritten": 0
           },
-          "runtimeRunId": "run_9d37fb2f-b9e7-454f-91b8-fbed2281d50a",
-          "runtimeTraceId": "trace_81ac140e-c077-44d8-a8f8-07c951432ff7"
+          "runtimeRunId": "run_296e3112-7523-4f52-8b9e-33b91192bc93",
+          "runtimeTraceId": "trace_d6bba744-2ee7-4634-bd64-fefc7e7196fe"
         },
         {
           "nodeId": "final",
           "kind": "output",
           "status": "succeeded",
           "superstep": 2,
-          "startedAt": "2026-12-21T00:32:24.243Z",
-          "endedAt": "2026-12-21T00:32:24.243Z",
-          "input": "Recorded.",
-          "output": "Recorded."
+          "startedAt": "2026-12-21T06:55:51.410Z",
+          "endedAt": "2026-12-21T06:55:51.411Z",
+          "input": "Already triaged: #111 bug P1.",
+          "output": "Already triaged: #111 bug P1."
         }
       ]
     },

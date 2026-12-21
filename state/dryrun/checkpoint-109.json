@@ -1,0 +1,127 @@
+{
+  "workflowRunId": "workflow_run_c41d8538-04f6-4a76-aafa-60d1aa8d39f5",
+  "checkpoint": {
+    "id": "workflow_checkpoint_8d8e8937-fd2e-4e7c-b700-35b873b4c030",
+    "phase": "finished",
+    "superstep": 2,
+    "createdAt": "2026-12-21T00:32:24.215Z",
+    "completedNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "scheduledNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "matchedEdgeIds": [
+      "input-triage",
+      "triage-final"
+    ],
+    "nextNodeIds": [],
+    "state": {
+      "input": {
+        "number": 109
+      },
+      "nodes": {
+        "input": {
+          "number": 109
+        },
+        "triage": {
+          "id": "run_3550c83a-7856-4eab-abd3-0fe8db3ead5d",
+          "agentId": "triage",
+          "sessionId": "session_50ebdc0c-289b-44d1-9956-2fd27315ca03",
+          "traceId": "trace_f9e47042-bca0-41fc-941f-ba7239167d92",
+          "content": "Recorded.",
+          "toolResults": [
+            {
+              "id": "call_109",
+              "name": "record_triage",
+              "ok": true,
+              "content": {
+                "recorded": true,
+                "number": 109,
+                "label": "bug",
+                "priority": "P2",
+                "note": "P2 bug: Dark mode text is unreadable (1)",
+                "at": "2026-12-21T00:32:24.210Z"
+              },
+              "metadata": {
+                "durationMs": 0
+              }
+            }
+          ],
+          "learningItems": 1,
+          "memoriesWritten": 0
+        },
+        "final": "Recorded."
+      },
+      "steps": [
+        {
+          "nodeId": "input",
+          "kind": "input",
+          "status": "succeeded",
+          "superstep": 0,
+          "startedAt": "2026-12-21T00:32:24.205Z",
+          "endedAt": "2026-12-21T00:32:24.205Z",
+          "input": {
+            "number": 109
+          },
+          "output": {
+            "number": 109
+          }
+        },
+        {
+          "nodeId": "triage",
+          "kind": "agent",
+          "status": "succeeded",
+          "superstep": 1,
+          "startedAt": "2026-12-21T00:32:24.205Z",
+          "endedAt": "2026-12-21T00:32:24.215Z",
+          "input": "Issue #109: Dark mode text is unreadable (1)\nReported by: designer\nBody: Secondary text on the settings page is #777 on #1a1a1a in dark mode.",
+          "output": {
+            "id": "run_3550c83a-7856-4eab-abd3-0fe8db3ead5d",
+            "agentId": "triage",
+            "sessionId": "session_50ebdc0c-289b-44d1-9956-2fd27315ca03",
+            "traceId": "trace_f9e47042-bca0-41fc-941f-ba7239167d92",
+            "content": "Recorded.",
+            "toolResults": [
+              {
+                "id": "call_109",
+                "name": "record_triage",
+                "ok": true,
+                "content": {
+                  "recorded": true,
+                  "number": 109,
+                  "label": "bug",
+                  "priority": "P2",
+                  "note": "P2 bug: Dark mode text is unreadable (1)",
+                  "at": "2026-12-21T00:32:24.210Z"
+                },
+                "metadata": {
+                  "durationMs": 0
+                }
+              }
+            ],
+            "learningItems": 1,
+            "memoriesWritten": 0
+          },
+          "runtimeRunId": "run_3550c83a-7856-4eab-abd3-0fe8db3ead5d",
+          "runtimeTraceId": "trace_f9e47042-bca0-41fc-941f-ba7239167d92"
+        },
+        {
+          "nodeId": "final",
+          "kind": "output",
+          "status": "succeeded",
+          "superstep": 2,
+          "startedAt": "2026-12-21T00:32:24.215Z",
+          "endedAt": "2026-12-21T00:32:24.215Z",
+          "input": "Recorded.",
+          "output": "Recorded."
+        }
+      ]
+    },
+    "graphFingerprint": "2448c5897a1dc76a78c509bfe5446b09a39e0de4edb51a7ef16b8ff62d8086aa"
+  }
+}

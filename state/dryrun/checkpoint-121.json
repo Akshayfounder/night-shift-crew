@@ -1,0 +1,127 @@
+{
+  "workflowRunId": "workflow_run_6106acdc-a815-4f84-a535-0f0d3314b6a0",
+  "checkpoint": {
+    "id": "workflow_checkpoint_72cd51af-90f5-41be-9724-7d552c2f30aa",
+    "phase": "finished",
+    "superstep": 2,
+    "createdAt": "2026-12-21T00:32:24.363Z",
+    "completedNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "scheduledNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "matchedEdgeIds": [
+      "input-triage",
+      "triage-final"
+    ],
+    "nextNodeIds": [],
+    "state": {
+      "input": {
+        "number": 121
+      },
+      "nodes": {
+        "input": {
+          "number": 121
+        },
+        "triage": {
+          "id": "run_b778ed95-25dd-4e02-b541-245a09eda7b1",
+          "agentId": "triage",
+          "sessionId": "session_eb0df0f7-f8cf-4ac1-a35b-4e5d2c35400b",
+          "traceId": "trace_a2602d8a-61b7-4e0a-a394-d6746917fc13",
+          "content": "Recorded.",
+          "toolResults": [
+            {
+              "id": "call_121",
+              "name": "record_triage",
+              "ok": true,
+              "content": {
+                "recorded": true,
+                "number": 121,
+                "label": "bug",
+                "priority": "P2",
+                "note": "P2 bug: Sync stops after a network drop (2)",
+                "at": "2026-12-21T00:32:24.358Z"
+              },
+              "metadata": {
+                "durationMs": 0
+              }
+            }
+          ],
+          "learningItems": 1,
+          "memoriesWritten": 0
+        },
+        "final": "Recorded."
+      },
+      "steps": [
+        {
+          "nodeId": "input",
+          "kind": "input",
+          "status": "succeeded",
+          "superstep": 0,
+          "startedAt": "2026-12-21T00:32:24.355Z",
+          "endedAt": "2026-12-21T00:32:24.355Z",
+          "input": {
+            "number": 121
+          },
+          "output": {
+            "number": 121
+          }
+        },
+        {
+          "nodeId": "triage",
+          "kind": "agent",
+          "status": "succeeded",
+          "superstep": 1,
+          "startedAt": "2026-12-21T00:32:24.355Z",
+          "endedAt": "2026-12-21T00:32:24.361Z",
+          "input": "Issue #121: Sync stops after a network drop (2)\nReported by: ops\nBody: When the laptop sleeps and wakes, the sync job never resumes. It stays 'running' in the tray until I restart the app.",
+          "output": {
+            "id": "run_b778ed95-25dd-4e02-b541-245a09eda7b1",
+            "agentId": "triage",
+            "sessionId": "session_eb0df0f7-f8cf-4ac1-a35b-4e5d2c35400b",
+            "traceId": "trace_a2602d8a-61b7-4e0a-a394-d6746917fc13",
+            "content": "Recorded.",
+            "toolResults": [
+              {
+                "id": "call_121",
+                "name": "record_triage",
+                "ok": true,
+                "content": {
+                  "recorded": true,
+                  "number": 121,
+                  "label": "bug",
+                  "priority": "P2",
+                  "note": "P2 bug: Sync stops after a network drop (2)",
+                  "at": "2026-12-21T00:32:24.358Z"
+                },
+                "metadata": {
+                  "durationMs": 0
+                }
+              }
+            ],
+            "learningItems": 1,
+            "memoriesWritten": 0
+          },
+          "runtimeRunId": "run_b778ed95-25dd-4e02-b541-245a09eda7b1",
+          "runtimeTraceId": "trace_a2602d8a-61b7-4e0a-a394-d6746917fc13"
+        },
+        {
+          "nodeId": "final",
+          "kind": "output",
+          "status": "succeeded",
+          "superstep": 2,
+          "startedAt": "2026-12-21T00:32:24.362Z",
+          "endedAt": "2026-12-21T00:32:24.363Z",
+          "input": "Recorded.",
+          "output": "Recorded."
+        }
+      ]
+    },
+    "graphFingerprint": "1a11872e16e1d3b10d4cb14dd5612566fabcfb046cb18572eabb27ef0bf2daa7"
+  }
+}

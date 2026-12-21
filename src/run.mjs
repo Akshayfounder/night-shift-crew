@@ -14,7 +14,7 @@
 import { appendFileSync, existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { openRouterModel, triageOne, writeMorningReport } from "./crew.mjs";
+import { buildReport, handoverPage, openRouterModel, triageOne } from "./crew.mjs";
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const RUNS = join(ROOT, "runs");
@@ -104,7 +104,8 @@ async function main() {
   const startedAt = Date.now();
   const progress = readJson(PROGRESS, { nextIndex: 0, startedAt: new Date().toISOString() });
 
-  const { model, close } = await pickModel();
+  // --report-only builds the report from the records, so it must not need a model or a key at all.
+  const { model, close } = reportOnly ? { model: null, close: null } : await pickModel();
   log(`start nextIndex=${progress.nextIndex} of ${issues.length} interval=${intervalMs / 60_000}m dryRun=${dryRun}`);
 
   try {
@@ -134,9 +135,9 @@ async function main() {
 
     const records = loadRecords();
     if (records.length > 0) {
-      const report = await writeMorningReport({ model, records });
-      writeFileSync(join(RUNS, "morning-report.md"), `${report.trim()}\n`);
-      log(`morning report written for ${records.length} issues`);
+      writeFileSync(join(RUNS, "morning-report.md"), `${buildReport(records)}\n`);
+      writeFileSync(join(RUNS, "handover.html"), handoverPage(records, issues));
+      log(`morning report and handover sheet written for ${records.length} issues`);
     }
   } finally {
     if (close) await close();

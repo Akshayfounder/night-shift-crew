@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Night shift handover</title>
+<style>
+ body{font:16px/1.5 system-ui,sans-serif;margin:2rem auto;max-width:60rem;padding:0 1rem;color:#111}
+ h1{font-size:1.5rem;margin-bottom:.25rem} .big{font-size:2.5rem;font-weight:700;margin:.5rem 0}
+ table{border-collapse:collapse;width:100%;margin:1rem 0} th,td{border-bottom:1px solid #ddd;padding:.4rem;text-align:left;font-size:.9rem}
+ .muted{color:#666} .two{display:flex;gap:2rem;flex-wrap:wrap} .two>div{flex:1 1 18rem}
+</style></head><body>
+<h1>Night shift handover</h1>
+<p class="muted">Built from the run's own records on 2026-12-21. No model wrote this page.</p>
+<div class="big">15 triaged · 0 still open</div>
+<div class="two">
+ <div><h2>For the maintainer</h2><p>Nothing was triaged twice.</p>
+ <p>Every issue in the queue has a record.</p></div>
+ <div><h2>For whoever asks how it is going</h2><p>P0: 2 · P1: 5 · P2: 4 · P3: 4</p>
+ <p>0 due for review today.</p></div>
+</div>
+<table><thead><tr><th>Issue</th><th>Label</th><th>Priority</th><th>What it is</th><th>Review</th></tr></thead>
+<tbody>
+<tr><td>#105</td><td>security</td><td>P0</td><td>API key exposed in error pages due to full Authorization header display.</td><td>2026-12-22</td></tr>
+<tr><td>#113</td><td>bug</td><td>P0</td><td>Second tab overwrites unsaved changes in first tab, causing data loss.</td><td>2026-12-22</td></tr>
+<tr><td>#101</td><td>bug</td><td>P1</td><td>Sync does not resume after laptop sleep/wake, requiring app restart.</td><td>2026-12-22</td></tr>
+<tr><td>#103</td><td>bug</td><td>P1</td><td>Importing from pkg fails with ERR_REQUIRE_ESM after upgrading to 2.x</td><td>2026-12-22</td></tr>
+<tr><td>#104</td><td>bug</td><td>P1</td><td>Export to CSV is missing the last row when more than 10 rows are present.</td><td>2026-12-22</td></tr>
+<tr><td>#111</td><td>bug</td><td>P1</td><td>Worker memory leaks, causing OOM after several hours.</td><td>2026-12-22</td></tr>
+<tr><td>#114</td><td>bug</td><td>P1</td><td>Issue #114: intermittent 502 errors from the search proxy, affecting roughly 1 in 20 requests.</td><td>2026-12-22</td></tr>
+<tr><td>#106</td><td>bug</td><td>P2</td><td>Flaky cart total test fails intermittently on rounding, needs rounding logic fix.</td><td>2026-12-24</td></tr>
+<tr><td>#107</td><td>performance</td><td>P2</td><td>Login page load time of 12 seconds on cold cache is a performance regression.</td><td>2026-12-24</td></tr>
+<tr><td>#109</td><td>bug</td><td>P2</td><td>Dark mode secondary text has insufficient contrast, making it unreadable.</td><td>2026-12-24</td></tr>
+<tr><td>#110</td><td>bug</td><td>P2</td><td>Cron job scheduled at 02:30 was silently skipped on the day the clocks moved for DST.</td><td>2026-12-24</td></tr>
+<tr><td>#102</td><td>docs</td><td>P3</td><td>README typo: step 3 shows `npm run start` while the script is `npm start`.</td><td>2026-12-28</td></tr>
+<tr><td>#108</td><td>question</td><td>P3</td><td>User asks how to rotate the webhook secret without downtime.</td><td>2026-12-28</td></tr>
+<tr><td>#112</td><td>docs</td><td>P3</td><td>The documentation example references the removed --legacy flag.</td><td>2026-12-28</td></tr>
+<tr><td>#115</td><td>question</td><td>P3</td><td>User asks whether the app can function offline.</td><td>2026-12-28</td></tr>
+</tbody></table>
+</body></html>

@@ -1,10 +1,10 @@
 {
-  "workflowRunId": "workflow_run_407ec5cd-3ebe-48b1-bba5-e10d3e06a945",
+  "workflowRunId": "workflow_run_8fc10e83-939f-4298-932c-b3e812a9079b",
   "checkpoint": {
-    "id": "workflow_checkpoint_7926de42-d953-459f-8e68-2bcf3f7a6d9c",
+    "id": "workflow_checkpoint_ae54d526-f383-4889-9e66-1d3cb51ff519",
     "phase": "finished",
     "superstep": 2,
-    "createdAt": "2026-12-21T00:32:24.033Z",
+    "createdAt": "2026-12-21T04:39:17.961Z",
     "completedNodeIds": [
       "input",
       "triage",
@@ -29,23 +29,23 @@
           "number": 101
         },
         "triage": {
-          "id": "run_9003c51e-2ed1-41e1-b210-eddbecb75954",
+          "id": "run_efc22e31-4342-4904-b1c7-f05814285434",
           "agentId": "triage",
-          "sessionId": "session_cffe308d-cc7c-4374-a831-a1818fd410d7",
-          "traceId": "trace_53e4e392-9d8c-4a0a-b2e8-6c65afb44a93",
-          "content": "Recorded.",
+          "sessionId": "session_fb506f80-ff3e-4727-98d9-c45e5476055e",
+          "traceId": "trace_c976fafc-b889-4124-b369-58ee2ec216bf",
+          "content": "Triage recorded: Sync does not resume after laptop sleep/wake, requiring app restart.",
           "toolResults": [
             {
-              "id": "call_101",
+              "id": "call-d2b9c807-1117-495d-886f-155a2e42f9f9",
               "name": "record_triage",
               "ok": true,
               "content": {
                 "recorded": true,
                 "number": 101,
                 "label": "bug",
-                "priority": "P2",
-                "note": "P2 bug: Sync stops after a network drop (1)",
-                "at": "2026-12-21T00:32:23.880Z"
+                "priority": "P1",
+                "note": "Sync does not resume after laptop sleep/wake, requiring app restart.",
+                "at": "2026-12-21T04:39:15.649Z"
               },
               "metadata": {
                 "durationMs": 0
@@ -55,7 +55,7 @@
           "learningItems": 1,
           "memoriesWritten": 0
         },
-        "final": "Recorded."
+        "final": "Triage recorded: Sync does not resume after laptop sleep/wake, requiring app restart."
       },
       "steps": [
         {
@@ -63,8 +63,8 @@
           "kind": "input",
           "status": "succeeded",
           "superstep": 0,
-          "startedAt": "2026-12-21T00:32:23.818Z",
-          "endedAt": "2026-12-21T00:32:23.820Z",
+          "startedAt": "2026-12-21T04:39:12.706Z",
+          "endedAt": "2026-12-21T04:39:12.708Z",
           "input": {
             "number": 101
           },
@@ -77,27 +77,27 @@
           "kind": "agent",
           "status": "succeeded",
           "superstep": 1,
-          "startedAt": "2026-12-21T00:32:23.822Z",
-          "endedAt": "2026-12-21T00:32:24.032Z",
+          "startedAt": "2026-12-21T04:39:12.711Z",
+          "endedAt": "2026-12-21T04:39:17.959Z",
           "input": "Issue #101: Sync stops after a network drop (1)\nReported by: ops\nBody: When the laptop sleeps and wakes, the sync job never resumes. It stays 'running' in the tray until I restart the app.",
           "output": {
-            "id": "run_9003c51e-2ed1-41e1-b210-eddbecb75954",
+            "id": "run_efc22e31-4342-4904-b1c7-f05814285434",
             "agentId": "triage",
-            "sessionId": "session_cffe308d-cc7c-4374-a831-a1818fd410d7",
-            "traceId": "trace_53e4e392-9d8c-4a0a-b2e8-6c65afb44a93",
-            "content": "Recorded.",
+            "sessionId": "session_fb506f80-ff3e-4727-98d9-c45e5476055e",
+            "traceId": "trace_c976fafc-b889-4124-b369-58ee2ec216bf",
+            "content": "Triage recorded: Sync does not resume after laptop sleep/wake, requiring app restart.",
             "toolResults": [
               {
-                "id": "call_101",
+                "id": "call-d2b9c807-1117-495d-886f-155a2e42f9f9",
                 "name": "record_triage",
                 "ok": true,
                 "content": {
                   "recorded": true,
                   "number": 101,
                   "label": "bug",
-                  "priority": "P2",
-                  "note": "P2 bug: Sync stops after a network drop (1)",
-                  "at": "2026-12-21T00:32:23.880Z"
+                  "priority": "P1",
+                  "note": "Sync does not resume after laptop sleep/wake, requiring app restart.",
+                  "at": "2026-12-21T04:39:15.649Z"
                 },
                 "metadata": {
                   "durationMs": 0
@@ -107,18 +107,18 @@
             "learningItems": 1,
             "memoriesWritten": 0
           },
-          "runtimeRunId": "run_9003c51e-2ed1-41e1-b210-eddbecb75954",
-          "runtimeTraceId": "trace_53e4e392-9d8c-4a0a-b2e8-6c65afb44a93"
+          "runtimeRunId": "run_efc22e31-4342-4904-b1c7-f05814285434",
+          "runtimeTraceId": "trace_c976fafc-b889-4124-b369-58ee2ec216bf"
         },
         {
           "nodeId": "final",
           "kind": "output",
           "status": "succeeded",
           "superstep": 2,
-          "startedAt": "2026-12-21T00:32:24.033Z",
-          "endedAt": "2026-12-21T00:32:24.033Z",
-          "input": "Recorded.",
-          "output": "Recorded."
+          "startedAt": "2026-12-21T04:39:17.960Z",
+          "endedAt": "2026-12-21T04:39:17.960Z",
+          "input": "Triage recorded: Sync does not resume after laptop sleep/wake, requiring app restart.",
+          "output": "Triage recorded: Sync does not resume after laptop sleep/wake, requiring app restart."
         }
       ]
     },

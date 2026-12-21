@@ -1,0 +1,127 @@
+{
+  "workflowRunId": "workflow_run_56c5db88-f219-4241-b565-360cc4bbdfc6",
+  "checkpoint": {
+    "id": "workflow_checkpoint_e497e6e6-115b-4e62-9a1e-6493a8ba99ac",
+    "phase": "finished",
+    "superstep": 2,
+    "createdAt": "2026-12-21T00:32:24.353Z",
+    "completedNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "scheduledNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "matchedEdgeIds": [
+      "input-triage",
+      "triage-final"
+    ],
+    "nextNodeIds": [],
+    "state": {
+      "input": {
+        "number": 120
+      },
+      "nodes": {
+        "input": {
+          "number": 120
+        },
+        "triage": {
+          "id": "run_008af532-6f86-48b8-8c94-9075f067711f",
+          "agentId": "triage",
+          "sessionId": "session_0ec755cd-613f-4064-ac75-f91fec1ef0a9",
+          "traceId": "trace_9432b67f-472c-4817-9c28-623c4e8575f8",
+          "content": "Recorded.",
+          "toolResults": [
+            {
+              "id": "call_120",
+              "name": "record_triage",
+              "ok": true,
+              "content": {
+                "recorded": true,
+                "number": 120,
+                "label": "performance",
+                "priority": "P2",
+                "note": "P2 performance: Slow query on the reports page (1)",
+                "at": "2026-12-21T00:32:24.347Z"
+              },
+              "metadata": {
+                "durationMs": 0
+              }
+            }
+          ],
+          "learningItems": 1,
+          "memoriesWritten": 0
+        },
+        "final": "Recorded."
+      },
+      "steps": [
+        {
+          "nodeId": "input",
+          "kind": "input",
+          "status": "succeeded",
+          "superstep": 0,
+          "startedAt": "2026-12-21T00:32:24.341Z",
+          "endedAt": "2026-12-21T00:32:24.341Z",
+          "input": {
+            "number": 120
+          },
+          "output": {
+            "number": 120
+          }
+        },
+        {
+          "nodeId": "triage",
+          "kind": "agent",
+          "status": "succeeded",
+          "superstep": 1,
+          "startedAt": "2026-12-21T00:32:24.341Z",
+          "endedAt": "2026-12-21T00:32:24.351Z",
+          "input": "Issue #120: Slow query on the reports page (1)\nReported by: analyst\nBody: The monthly report page takes 30 seconds when there are more than 5k rows.",
+          "output": {
+            "id": "run_008af532-6f86-48b8-8c94-9075f067711f",
+            "agentId": "triage",
+            "sessionId": "session_0ec755cd-613f-4064-ac75-f91fec1ef0a9",
+            "traceId": "trace_9432b67f-472c-4817-9c28-623c4e8575f8",
+            "content": "Recorded.",
+            "toolResults": [
+              {
+                "id": "call_120",
+                "name": "record_triage",
+                "ok": true,
+                "content": {
+                  "recorded": true,
+                  "number": 120,
+                  "label": "performance",
+                  "priority": "P2",
+                  "note": "P2 performance: Slow query on the reports page (1)",
+                  "at": "2026-12-21T00:32:24.347Z"
+                },
+                "metadata": {
+                  "durationMs": 0
+                }
+              }
+            ],
+            "learningItems": 1,
+            "memoriesWritten": 0
+          },
+          "runtimeRunId": "run_008af532-6f86-48b8-8c94-9075f067711f",
+          "runtimeTraceId": "trace_9432b67f-472c-4817-9c28-623c4e8575f8"
+        },
+        {
+          "nodeId": "final",
+          "kind": "output",
+          "status": "succeeded",
+          "superstep": 2,
+          "startedAt": "2026-12-21T00:32:24.352Z",
+          "endedAt": "2026-12-21T00:32:24.352Z",
+          "input": "Recorded.",
+          "output": "Recorded."
+        }
+      ]
+    },
+    "graphFingerprint": "1a93c13721d869f352e10701857bacb91419c0ddda08b36224fe165fbc0196e4"
+  }
+}

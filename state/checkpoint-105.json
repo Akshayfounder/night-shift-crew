@@ -1,10 +1,10 @@
 {
-  "workflowRunId": "workflow_run_4785c9a0-23a8-4d5b-9da8-83d79737be6f",
+  "workflowRunId": "workflow_run_93c3916a-34b6-4a58-8fd0-42c64b9de926",
   "checkpoint": {
-    "id": "workflow_checkpoint_3d759e05-f605-4cef-bcca-54a24b9a7a66",
+    "id": "workflow_checkpoint_d482d72a-c5b0-4b88-9c96-1add52f63450",
     "phase": "finished",
     "superstep": 2,
-    "createdAt": "2026-12-21T00:32:24.168Z",
+    "createdAt": "2026-12-21T06:51:40.387Z",
     "completedNodeIds": [
       "input",
       "triage",
@@ -29,14 +29,14 @@
           "number": 105
         },
         "triage": {
-          "id": "run_5443f341-4589-4725-80ce-3189b9619322",
+          "id": "run_33d22dad-249d-43c4-b4d5-6dd1e49d441d",
           "agentId": "triage",
-          "sessionId": "session_e5f3e937-5303-4a07-ad39-b61a68e2c4a5",
-          "traceId": "trace_53077301-3f37-4096-8add-e663160cdf0a",
-          "content": "Recorded.",
+          "sessionId": "session_825545bc-b7b4-4ca2-aa3a-b6c24b55ea68",
+          "traceId": "trace_8bb705e8-15fc-4d62-bdc6-2cd1c8cda8e1",
+          "content": "Issue #105 triaged as security, P0 priority. The decision has been recorded.",
           "toolResults": [
             {
-              "id": "call_105",
+              "id": "call-7c3bd7bd-e75e-4b72-a052-c5a2806cf124",
               "name": "record_triage",
               "ok": true,
               "content": {
@@ -44,18 +44,18 @@
                 "number": 105,
                 "label": "security",
                 "priority": "P0",
-                "note": "P0 security: API key printed in the error page (1)",
-                "at": "2026-12-21T00:32:24.157Z"
+                "note": "API key exposed in error pages due to full Authorization header display.",
+                "at": "2026-12-21T06:51:39.378Z"
               },
               "metadata": {
-                "durationMs": 0
+                "durationMs": 2
               }
             }
           ],
           "learningItems": 1,
           "memoriesWritten": 0
         },
-        "final": "Recorded."
+        "final": "Issue #105 triaged as security, P0 priority. The decision has been recorded."
       },
       "steps": [
         {
@@ -63,8 +63,8 @@
           "kind": "input",
           "status": "succeeded",
           "superstep": 0,
-          "startedAt": "2026-12-21T00:32:24.147Z",
-          "endedAt": "2026-12-21T00:32:24.147Z",
+          "startedAt": "2026-12-21T06:51:35.840Z",
+          "endedAt": "2026-12-21T06:51:35.842Z",
           "input": {
             "number": 105
           },
@@ -77,18 +77,18 @@
           "kind": "agent",
           "status": "succeeded",
           "superstep": 1,
-          "startedAt": "2026-12-21T00:32:24.148Z",
-          "endedAt": "2026-12-21T00:32:24.166Z",
+          "startedAt": "2026-12-21T06:51:35.846Z",
+          "endedAt": "2026-12-21T06:51:40.385Z",
           "input": "Issue #105: API key printed in the error page (1)\nReported by: security\nBody: When a request fails the full Authorization header is shown in the HTML error. That leaks the key.",
           "output": {
-            "id": "run_5443f341-4589-4725-80ce-3189b9619322",
+            "id": "run_33d22dad-249d-43c4-b4d5-6dd1e49d441d",
             "agentId": "triage",
-            "sessionId": "session_e5f3e937-5303-4a07-ad39-b61a68e2c4a5",
-            "traceId": "trace_53077301-3f37-4096-8add-e663160cdf0a",
-            "content": "Recorded.",
+            "sessionId": "session_825545bc-b7b4-4ca2-aa3a-b6c24b55ea68",
+            "traceId": "trace_8bb705e8-15fc-4d62-bdc6-2cd1c8cda8e1",
+            "content": "Issue #105 triaged as security, P0 priority. The decision has been recorded.",
             "toolResults": [
               {
-                "id": "call_105",
+                "id": "call-7c3bd7bd-e75e-4b72-a052-c5a2806cf124",
                 "name": "record_triage",
                 "ok": true,
                 "content": {
@@ -96,29 +96,29 @@
                   "number": 105,
                   "label": "security",
                   "priority": "P0",
-                  "note": "P0 security: API key printed in the error page (1)",
-                  "at": "2026-12-21T00:32:24.157Z"
+                  "note": "API key exposed in error pages due to full Authorization header display.",
+                  "at": "2026-12-21T06:51:39.378Z"
                 },
                 "metadata": {
-                  "durationMs": 0
+                  "durationMs": 2
                 }
               }
             ],
             "learningItems": 1,
             "memoriesWritten": 0
           },
-          "runtimeRunId": "run_5443f341-4589-4725-80ce-3189b9619322",
-          "runtimeTraceId": "trace_53077301-3f37-4096-8add-e663160cdf0a"
+          "runtimeRunId": "run_33d22dad-249d-43c4-b4d5-6dd1e49d441d",
+          "runtimeTraceId": "trace_8bb705e8-15fc-4d62-bdc6-2cd1c8cda8e1"
         },
         {
           "nodeId": "final",
           "kind": "output",
           "status": "succeeded",
           "superstep": 2,
-          "startedAt": "2026-12-21T00:32:24.167Z",
-          "endedAt": "2026-12-21T00:32:24.167Z",
-          "input": "Recorded.",
-          "output": "Recorded."
+          "startedAt": "2026-12-21T06:51:40.386Z",
+          "endedAt": "2026-12-21T06:51:40.386Z",
+          "input": "Issue #105 triaged as security, P0 priority. The decision has been recorded.",
+          "output": "Issue #105 triaged as security, P0 priority. The decision has been recorded."
         }
       ]
     },

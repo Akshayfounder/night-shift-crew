@@ -1,10 +1,10 @@
 {
-  "workflowRunId": "workflow_run_b0b677d7-16b6-4f1d-a30a-af843d1f3cdb",
+  "workflowRunId": "workflow_run_ebaed8d9-a3c5-4e0d-97b8-d0bdf838165f",
   "checkpoint": {
-    "id": "workflow_checkpoint_ea190b74-b502-4846-a6e6-303e1cab174b",
+    "id": "workflow_checkpoint_666fae9d-29fe-44aa-b211-a8ad64fc444d",
     "phase": "finished",
     "superstep": 2,
-    "createdAt": "2026-12-21T00:32:24.265Z",
+    "createdAt": "2026-12-21T06:56:04.113Z",
     "completedNodeIds": [
       "input",
       "triage",
@@ -29,14 +29,14 @@
           "number": 113
         },
         "triage": {
-          "id": "run_7003b84e-6651-4169-9241-f4813d4a78fb",
+          "id": "run_2adb719b-047e-4b61-9d93-b2819fba9dea",
           "agentId": "triage",
-          "sessionId": "session_005ed593-730d-481c-b0fa-9a83db0022e9",
-          "traceId": "trace_32d0857b-c750-46da-a463-de381b67a33c",
-          "content": "Recorded.",
+          "sessionId": "session_33b6e328-862b-4aad-898d-5d3fc863080e",
+          "traceId": "trace_38551596-8978-4e0f-af80-4b7e61cdda83",
+          "content": "Triage recorded for issue #113: label **bug**, priority **P0**, note “Second tab overwrites unsaved changes in first tab, causing data loss.”",
           "toolResults": [
             {
-              "id": "call_113",
+              "id": "call-46aecec8-3507-4b46-bd62-cfff4d028448",
               "name": "record_triage",
               "ok": true,
               "content": {
@@ -44,8 +44,8 @@
                 "number": 113,
                 "label": "bug",
                 "priority": "P0",
-                "note": "P0 bug: Data loss when two tabs edit the same note (1)",
-                "at": "2026-12-21T00:32:24.258Z"
+                "note": "Second tab overwrites unsaved changes in first tab, causing data loss.",
+                "at": "2026-12-21T06:56:00.615Z"
               },
               "metadata": {
                 "durationMs": 0
@@ -55,7 +55,7 @@
           "learningItems": 1,
           "memoriesWritten": 0
         },
-        "final": "Recorded."
+        "final": "Triage recorded for issue #113: label **bug**, priority **P0**, note “Second tab overwrites unsaved changes in first tab, causing data loss.”"
       },
       "steps": [
         {
@@ -63,8 +63,8 @@
           "kind": "input",
           "status": "succeeded",
           "superstep": 0,
-          "startedAt": "2026-12-21T00:32:24.255Z",
-          "endedAt": "2026-12-21T00:32:24.255Z",
+          "startedAt": "2026-12-21T06:55:58.134Z",
+          "endedAt": "2026-12-21T06:55:58.134Z",
           "input": {
             "number": 113
           },
@@ -77,18 +77,18 @@
           "kind": "agent",
           "status": "succeeded",
           "superstep": 1,
-          "startedAt": "2026-12-21T00:32:24.255Z",
-          "endedAt": "2026-12-21T00:32:24.263Z",
+          "startedAt": "2026-12-21T06:55:58.135Z",
+          "endedAt": "2026-12-21T06:56:04.111Z",
           "input": "Issue #113: Data loss when two tabs edit the same note (1)\nReported by: user\nBody: The second tab overwrites the first without a warning.",
           "output": {
-            "id": "run_7003b84e-6651-4169-9241-f4813d4a78fb",
+            "id": "run_2adb719b-047e-4b61-9d93-b2819fba9dea",
             "agentId": "triage",
-            "sessionId": "session_005ed593-730d-481c-b0fa-9a83db0022e9",
-            "traceId": "trace_32d0857b-c750-46da-a463-de381b67a33c",
-            "content": "Recorded.",
+            "sessionId": "session_33b6e328-862b-4aad-898d-5d3fc863080e",
+            "traceId": "trace_38551596-8978-4e0f-af80-4b7e61cdda83",
+            "content": "Triage recorded for issue #113: label **bug**, priority **P0**, note “Second tab overwrites unsaved changes in first tab, causing data loss.”",
             "toolResults": [
               {
-                "id": "call_113",
+                "id": "call-46aecec8-3507-4b46-bd62-cfff4d028448",
                 "name": "record_triage",
                 "ok": true,
                 "content": {
@@ -96,8 +96,8 @@
                   "number": 113,
                   "label": "bug",
                   "priority": "P0",
-                  "note": "P0 bug: Data loss when two tabs edit the same note (1)",
-                  "at": "2026-12-21T00:32:24.258Z"
+                  "note": "Second tab overwrites unsaved changes in first tab, causing data loss.",
+                  "at": "2026-12-21T06:56:00.615Z"
                 },
                 "metadata": {
                   "durationMs": 0
@@ -107,18 +107,18 @@
             "learningItems": 1,
             "memoriesWritten": 0
           },
-          "runtimeRunId": "run_7003b84e-6651-4169-9241-f4813d4a78fb",
-          "runtimeTraceId": "trace_32d0857b-c750-46da-a463-de381b67a33c"
+          "runtimeRunId": "run_2adb719b-047e-4b61-9d93-b2819fba9dea",
+          "runtimeTraceId": "trace_38551596-8978-4e0f-af80-4b7e61cdda83"
         },
         {
           "nodeId": "final",
           "kind": "output",
           "status": "succeeded",
           "superstep": 2,
-          "startedAt": "2026-12-21T00:32:24.264Z",
-          "endedAt": "2026-12-21T00:32:24.264Z",
-          "input": "Recorded.",
-          "output": "Recorded."
+          "startedAt": "2026-12-21T06:56:04.113Z",
+          "endedAt": "2026-12-21T06:56:04.113Z",
+          "input": "Triage recorded for issue #113: label **bug**, priority **P0**, note “Second tab overwrites unsaved changes in first tab, causing data loss.”",
+          "output": "Triage recorded for issue #113: label **bug**, priority **P0**, note “Second tab overwrites unsaved changes in first tab, causing data loss.”"
         }
       ]
     },

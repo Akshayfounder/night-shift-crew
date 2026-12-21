@@ -1,10 +1,10 @@
 {
-  "workflowRunId": "workflow_run_df8dd226-38d3-4b01-b19e-c8b90a627cc9",
+  "workflowRunId": "workflow_run_1a566d21-c04c-4876-a6c8-8cbe58246a9c",
   "checkpoint": {
-    "id": "workflow_checkpoint_f0fc598d-acd3-4d30-bb42-5e25163c6242",
+    "id": "workflow_checkpoint_085d8974-64a2-4a38-b398-122ff91efd1d",
     "phase": "finished",
     "superstep": 2,
-    "createdAt": "2026-12-21T00:32:24.277Z",
+    "createdAt": "2026-12-21T06:56:12.224Z",
     "completedNodeIds": [
       "input",
       "triage",
@@ -29,33 +29,33 @@
           "number": 114
         },
         "triage": {
-          "id": "run_69dce1c5-f0a0-4a52-a9d3-c67f62f07627",
+          "id": "run_75a02f50-fd6c-4b4a-a03a-7935ebb5e42a",
           "agentId": "triage",
-          "sessionId": "session_735f6534-bef8-49f2-979f-512dc0625358",
-          "traceId": "trace_cff63250-93d0-4077-a5c8-194ed24230f3",
-          "content": "Recorded.",
+          "sessionId": "session_2cd9b521-5348-4095-8e6e-f05deec2343d",
+          "traceId": "trace_2303d184-0bfe-493b-a909-df50952a3cb9",
+          "content": "Issue #114 triaged as **bug** with **P1** priority – intermittent 502 errors from the search proxy, affecting roughly 1 in 20 requests.",
           "toolResults": [
             {
-              "id": "call_114",
+              "id": "call-9b303bc1-080f-43bf-8c89-aaf29173aa96",
               "name": "record_triage",
               "ok": true,
               "content": {
                 "recorded": true,
                 "number": 114,
-                "label": "tests",
-                "priority": "P2",
-                "note": "P2 tests: Intermittent 502 from the search endpoint (1)",
-                "at": "2026-12-21T00:32:24.272Z"
+                "label": "bug",
+                "priority": "P1",
+                "note": "Issue #114: intermittent 502 errors from the search proxy, affecting roughly 1 in 20 requests.",
+                "at": "2026-12-21T06:56:10.484Z"
               },
               "metadata": {
-                "durationMs": 0
+                "durationMs": 1
               }
             }
           ],
           "learningItems": 1,
           "memoriesWritten": 0
         },
-        "final": "Recorded."
+        "final": "Issue #114 triaged as **bug** with **P1** priority – intermittent 502 errors from the search proxy, affecting roughly 1 in 20 requests."
       },
       "steps": [
         {
@@ -63,8 +63,8 @@
           "kind": "input",
           "status": "succeeded",
           "superstep": 0,
-          "startedAt": "2026-12-21T00:32:24.266Z",
-          "endedAt": "2026-12-21T00:32:24.266Z",
+          "startedAt": "2026-12-21T06:56:04.115Z",
+          "endedAt": "2026-12-21T06:56:04.115Z",
           "input": {
             "number": 114
           },
@@ -77,48 +77,48 @@
           "kind": "agent",
           "status": "succeeded",
           "superstep": 1,
-          "startedAt": "2026-12-21T00:32:24.266Z",
-          "endedAt": "2026-12-21T00:32:24.276Z",
+          "startedAt": "2026-12-21T06:56:04.116Z",
+          "endedAt": "2026-12-21T06:56:12.223Z",
           "input": "Issue #114: Intermittent 502 from the search endpoint (1)\nReported by: sre\nBody: About one search in twenty returns 502 from the proxy.",
           "output": {
-            "id": "run_69dce1c5-f0a0-4a52-a9d3-c67f62f07627",
+            "id": "run_75a02f50-fd6c-4b4a-a03a-7935ebb5e42a",
             "agentId": "triage",
-            "sessionId": "session_735f6534-bef8-49f2-979f-512dc0625358",
-            "traceId": "trace_cff63250-93d0-4077-a5c8-194ed24230f3",
-            "content": "Recorded.",
+            "sessionId": "session_2cd9b521-5348-4095-8e6e-f05deec2343d",
+            "traceId": "trace_2303d184-0bfe-493b-a909-df50952a3cb9",
+            "content": "Issue #114 triaged as **bug** with **P1** priority – intermittent 502 errors from the search proxy, affecting roughly 1 in 20 requests.",
             "toolResults": [
               {
-                "id": "call_114",
+                "id": "call-9b303bc1-080f-43bf-8c89-aaf29173aa96",
                 "name": "record_triage",
                 "ok": true,
                 "content": {
                   "recorded": true,
                   "number": 114,
-                  "label": "tests",
-                  "priority": "P2",
-                  "note": "P2 tests: Intermittent 502 from the search endpoint (1)",
-                  "at": "2026-12-21T00:32:24.272Z"
+                  "label": "bug",
+                  "priority": "P1",
+                  "note": "Issue #114: intermittent 502 errors from the search proxy, affecting roughly 1 in 20 requests.",
+                  "at": "2026-12-21T06:56:10.484Z"
                 },
                 "metadata": {
-                  "durationMs": 0
+                  "durationMs": 1
                 }
               }
             ],
             "learningItems": 1,
             "memoriesWritten": 0
           },
-          "runtimeRunId": "run_69dce1c5-f0a0-4a52-a9d3-c67f62f07627",
-          "runtimeTraceId": "trace_cff63250-93d0-4077-a5c8-194ed24230f3"
+          "runtimeRunId": "run_75a02f50-fd6c-4b4a-a03a-7935ebb5e42a",
+          "runtimeTraceId": "trace_2303d184-0bfe-493b-a909-df50952a3cb9"
         },
         {
           "nodeId": "final",
           "kind": "output",
           "status": "succeeded",
           "superstep": 2,
-          "startedAt": "2026-12-21T00:32:24.277Z",
-          "endedAt": "2026-12-21T00:32:24.277Z",
-          "input": "Recorded.",
-          "output": "Recorded."
+          "startedAt": "2026-12-21T06:56:12.223Z",
+          "endedAt": "2026-12-21T06:56:12.224Z",
+          "input": "Issue #114 triaged as **bug** with **P1** priority – intermittent 502 errors from the search proxy, affecting roughly 1 in 20 requests.",
+          "output": "Issue #114 triaged as **bug** with **P1** priority – intermittent 502 errors from the search proxy, affecting roughly 1 in 20 requests."
         }
       ]
     },

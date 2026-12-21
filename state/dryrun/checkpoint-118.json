@@ -1,0 +1,127 @@
+{
+  "workflowRunId": "workflow_run_0207c093-6ff4-4d0b-b0e8-90f62a2bea85",
+  "checkpoint": {
+    "id": "workflow_checkpoint_b5c88c0a-4077-44f5-9678-740aea34f068",
+    "phase": "finished",
+    "superstep": 2,
+    "createdAt": "2026-12-21T00:32:24.332Z",
+    "completedNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "scheduledNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "matchedEdgeIds": [
+      "input-triage",
+      "triage-final"
+    ],
+    "nextNodeIds": [],
+    "state": {
+      "input": {
+        "number": 118
+      },
+      "nodes": {
+        "input": {
+          "number": 118
+        },
+        "triage": {
+          "id": "run_afffec19-7a82-4f52-9fe1-6722427916ea",
+          "agentId": "triage",
+          "sessionId": "session_fc0dc8ab-955f-415f-9c71-628ecdfd5899",
+          "traceId": "trace_a8536ffe-1253-4e4a-a19d-325a732a8c0b",
+          "content": "Recorded.",
+          "toolResults": [
+            {
+              "id": "call_118",
+              "name": "record_triage",
+              "ok": true,
+              "content": {
+                "recorded": true,
+                "number": 118,
+                "label": "performance",
+                "priority": "P2",
+                "note": "P2 performance: Test suite times out in CI only (1)",
+                "at": "2026-12-21T00:32:24.327Z"
+              },
+              "metadata": {
+                "durationMs": 0
+              }
+            }
+          ],
+          "learningItems": 1,
+          "memoriesWritten": 0
+        },
+        "final": "Recorded."
+      },
+      "steps": [
+        {
+          "nodeId": "input",
+          "kind": "input",
+          "status": "succeeded",
+          "superstep": 0,
+          "startedAt": "2026-12-21T00:32:24.324Z",
+          "endedAt": "2026-12-21T00:32:24.324Z",
+          "input": {
+            "number": 118
+          },
+          "output": {
+            "number": 118
+          }
+        },
+        {
+          "nodeId": "triage",
+          "kind": "agent",
+          "status": "succeeded",
+          "superstep": 1,
+          "startedAt": "2026-12-21T00:32:24.324Z",
+          "endedAt": "2026-12-21T00:32:24.331Z",
+          "input": "Issue #118: Test suite times out in CI only (1)\nReported by: maintainer\nBody: Locally the suite takes 40 seconds, in CI it hits the 10 minute timeout.",
+          "output": {
+            "id": "run_afffec19-7a82-4f52-9fe1-6722427916ea",
+            "agentId": "triage",
+            "sessionId": "session_fc0dc8ab-955f-415f-9c71-628ecdfd5899",
+            "traceId": "trace_a8536ffe-1253-4e4a-a19d-325a732a8c0b",
+            "content": "Recorded.",
+            "toolResults": [
+              {
+                "id": "call_118",
+                "name": "record_triage",
+                "ok": true,
+                "content": {
+                  "recorded": true,
+                  "number": 118,
+                  "label": "performance",
+                  "priority": "P2",
+                  "note": "P2 performance: Test suite times out in CI only (1)",
+                  "at": "2026-12-21T00:32:24.327Z"
+                },
+                "metadata": {
+                  "durationMs": 0
+                }
+              }
+            ],
+            "learningItems": 1,
+            "memoriesWritten": 0
+          },
+          "runtimeRunId": "run_afffec19-7a82-4f52-9fe1-6722427916ea",
+          "runtimeTraceId": "trace_a8536ffe-1253-4e4a-a19d-325a732a8c0b"
+        },
+        {
+          "nodeId": "final",
+          "kind": "output",
+          "status": "succeeded",
+          "superstep": 2,
+          "startedAt": "2026-12-21T00:32:24.331Z",
+          "endedAt": "2026-12-21T00:32:24.331Z",
+          "input": "Recorded.",
+          "output": "Recorded."
+        }
+      ]
+    },
+    "graphFingerprint": "5ebdbe75d5ebf46eebaaefe349450f27de457b1a29c76b32d2898fd24118dfa4"
+  }
+}

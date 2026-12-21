@@ -1,23 +1,19 @@
 {
-  "workflowRunId": "workflow_run_5b3f1f7a-cf10-4a05-823e-ec69dbacab2d",
+  "workflowRunId": "workflow_run_92c6212e-c14c-4aa2-8061-b5532dad6908",
   "checkpoint": {
-    "id": "workflow_checkpoint_1e52cbd8-2ec4-4cc3-9c85-35147f4ea2e4",
-    "phase": "finished",
-    "superstep": 2,
-    "createdAt": "2026-12-21T00:32:24.517Z",
+    "id": "workflow_checkpoint_d5fb5f76-010b-493e-b967-07b7c0a62875",
+    "phase": "failed",
+    "superstep": 1,
+    "createdAt": "2026-12-21T07:01:14.718Z",
     "completedNodeIds": [
-      "input",
-      "triage",
-      "final"
+      "input"
     ],
     "scheduledNodeIds": [
       "input",
-      "triage",
-      "final"
+      "triage"
     ],
     "matchedEdgeIds": [
-      "input-triage",
-      "triage-final"
+      "input-triage"
     ],
     "nextNodeIds": [],
     "state": {
@@ -27,35 +23,7 @@
       "nodes": {
         "input": {
           "number": 138
-        },
-        "triage": {
-          "id": "run_2d7ab7cd-e08e-4a23-b1cf-d1cf6a4f857b",
-          "agentId": "triage",
-          "sessionId": "session_03312efb-2dee-4d6d-a264-4840f8dee159",
-          "traceId": "trace_2f082307-cd32-4d6a-85f4-ebf13154e894",
-          "content": "Recorded.",
-          "toolResults": [
-            {
-              "id": "call_138",
-              "name": "record_triage",
-              "ok": true,
-              "content": {
-                "recorded": true,
-                "number": 138,
-                "label": "performance",
-                "priority": "P2",
-                "note": "P2 performance: Test suite times out in CI only (2)",
-                "at": "2026-12-21T00:32:24.514Z"
-              },
-              "metadata": {
-                "durationMs": 0
-              }
-            }
-          ],
-          "learningItems": 1,
-          "memoriesWritten": 0
-        },
-        "final": "Recorded."
+        }
       },
       "steps": [
         {
@@ -63,8 +31,8 @@
           "kind": "input",
           "status": "succeeded",
           "superstep": 0,
-          "startedAt": "2026-12-21T00:32:24.511Z",
-          "endedAt": "2026-12-21T00:32:24.511Z",
+          "startedAt": "2026-12-21T07:01:04.590Z",
+          "endedAt": "2026-12-21T07:01:04.590Z",
           "input": {
             "number": 138
           },
@@ -75,50 +43,12 @@
         {
           "nodeId": "triage",
           "kind": "agent",
-          "status": "succeeded",
+          "status": "failed",
           "superstep": 1,
-          "startedAt": "2026-12-21T00:32:24.512Z",
-          "endedAt": "2026-12-21T00:32:24.517Z",
+          "startedAt": "2026-12-21T07:01:04.591Z",
+          "endedAt": "2026-12-21T07:01:14.718Z",
           "input": "Issue #138: Test suite times out in CI only (2)\nReported by: maintainer\nBody: Locally the suite takes 40 seconds, in CI it hits the 10 minute timeout.",
-          "output": {
-            "id": "run_2d7ab7cd-e08e-4a23-b1cf-d1cf6a4f857b",
-            "agentId": "triage",
-            "sessionId": "session_03312efb-2dee-4d6d-a264-4840f8dee159",
-            "traceId": "trace_2f082307-cd32-4d6a-85f4-ebf13154e894",
-            "content": "Recorded.",
-            "toolResults": [
-              {
-                "id": "call_138",
-                "name": "record_triage",
-                "ok": true,
-                "content": {
-                  "recorded": true,
-                  "number": 138,
-                  "label": "performance",
-                  "priority": "P2",
-                  "note": "P2 performance: Test suite times out in CI only (2)",
-                  "at": "2026-12-21T00:32:24.514Z"
-                },
-                "metadata": {
-                  "durationMs": 0
-                }
-              }
-            ],
-            "learningItems": 1,
-            "memoriesWritten": 0
-          },
-          "runtimeRunId": "run_2d7ab7cd-e08e-4a23-b1cf-d1cf6a4f857b",
-          "runtimeTraceId": "trace_2f082307-cd32-4d6a-85f4-ebf13154e894"
-        },
-        {
-          "nodeId": "final",
-          "kind": "output",
-          "status": "succeeded",
-          "superstep": 2,
-          "startedAt": "2026-12-21T00:32:24.517Z",
-          "endedAt": "2026-12-21T00:32:24.517Z",
-          "input": "Recorded.",
-          "output": "Recorded."
+          "error": "Model provider crew-model failed: 429 {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit\",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"50\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1797897600000\"},\"limit_source\":\"openrouter_free_tier_daily\",\"remedy_hint\":\"Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.\",\"provider_name\":null}},\"user_id\":\"user_3Ld5jt3R12XKsGffMdU2hjgO13y\"}"
         }
       ]
     },

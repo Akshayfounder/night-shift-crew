@@ -1,15 +1,23 @@
-Overnight the crew triaged 40 issues: 16 bug, 6 docs, 4 security, 8 performance, 2 tests, 2 question, 2 deps.
+# Morning report
 
-Needs you today:
-- issue #103 bug P1: P1 bug: Upgrade requests to 2.x throws on import (1)
-- issue #105 security P0: P0 security: API key printed in the error page (1)
-- issue #106 bug P1: P1 bug: Flaky test: cart total (1)
-- issue #108 security P0: P0 security: How do I rotate the webhook secret? (1)
-- issue #113 bug P0: P0 bug: Data loss when two tabs edit the same note (1)
-- issue #117 bug P1: P1 bug: Copy button copies the wrong field (1)
-- issue #123 bug P1: P1 bug: Upgrade requests to 2.x throws on import (2)
-- issue #125 security P0: P0 security: API key printed in the error page (2)
-- issue #126 bug P1: P1 bug: Flaky test: cart total (2)
-- issue #128 security P0: P0 security: How do I rotate the webhook secret? (2)
-- issue #133 bug P0: P0 bug: Data loss when two tabs edit the same note (2)
-- issue #137 bug P1: P1 bug: Copy button copies the wrong field (2)
+**0 issues need you today.**
+
+Nothing is due today. Everything triaged so far is waiting on its review date.
+
+## Covered
+
+15 issues triaged: 9 bug, 2 docs, 1 security, 1 performance, 2 question.
+
+## Coming back
+
+- 2026-12-22 — #101 bug P1
+- 2026-12-22 — #103 bug P1
+- 2026-12-22 — #104 bug P1
+- 2026-12-22 — #105 security P0
+- 2026-12-22 — #111 bug P1
+- 2026-12-22 — #113 bug P0
+- 2026-12-22 — #114 bug P1
+- 2026-12-24 — #106 bug P2
+- 2026-12-24 — #107 performance P2
+- 2026-12-24 — #109 bug P2
+

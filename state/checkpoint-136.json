@@ -1,23 +1,19 @@
 {
-  "workflowRunId": "workflow_run_489028f8-3f6c-4a99-ab41-2b69f5b9757a",
+  "workflowRunId": "workflow_run_88e967bf-4f97-4845-ac41-c6f115ae57cb",
   "checkpoint": {
-    "id": "workflow_checkpoint_f4ff0b97-071a-4cab-994e-956c2a3918ba",
-    "phase": "finished",
-    "superstep": 2,
-    "createdAt": "2026-12-21T00:32:24.501Z",
+    "id": "workflow_checkpoint_9aae6f06-027f-4948-8b03-bb7ffbdcab11",
+    "phase": "failed",
+    "superstep": 1,
+    "createdAt": "2026-12-21T07:00:44.630Z",
     "completedNodeIds": [
-      "input",
-      "triage",
-      "final"
+      "input"
     ],
     "scheduledNodeIds": [
       "input",
-      "triage",
-      "final"
+      "triage"
     ],
     "matchedEdgeIds": [
-      "input-triage",
-      "triage-final"
+      "input-triage"
     ],
     "nextNodeIds": [],
     "state": {
@@ -27,35 +23,7 @@
       "nodes": {
         "input": {
           "number": 136
-        },
-        "triage": {
-          "id": "run_9a821f29-b794-4ea8-a9d7-e2c357304a6a",
-          "agentId": "triage",
-          "sessionId": "session_ee415c0d-0acc-4f83-afd1-52577343af54",
-          "traceId": "trace_2511de4a-0835-4d79-9d0c-af288845abf3",
-          "content": "Recorded.",
-          "toolResults": [
-            {
-              "id": "call_136",
-              "name": "record_triage",
-              "ok": true,
-              "content": {
-                "recorded": true,
-                "number": 136,
-                "label": "deps",
-                "priority": "P2",
-                "note": "P2 deps: Dependency pinned to a version with a CVE (2)",
-                "at": "2026-12-21T00:32:24.497Z"
-              },
-              "metadata": {
-                "durationMs": 0
-              }
-            }
-          ],
-          "learningItems": 1,
-          "memoriesWritten": 0
-        },
-        "final": "Recorded."
+        }
       },
       "steps": [
         {
@@ -63,8 +31,8 @@
           "kind": "input",
           "status": "succeeded",
           "superstep": 0,
-          "startedAt": "2026-12-21T00:32:24.494Z",
-          "endedAt": "2026-12-21T00:32:24.494Z",
+          "startedAt": "2026-12-21T07:00:34.371Z",
+          "endedAt": "2026-12-21T07:00:34.371Z",
           "input": {
             "number": 136
           },
@@ -75,50 +43,12 @@
         {
           "nodeId": "triage",
           "kind": "agent",
-          "status": "succeeded",
+          "status": "failed",
           "superstep": 1,
-          "startedAt": "2026-12-21T00:32:24.495Z",
-          "endedAt": "2026-12-21T00:32:24.500Z",
+          "startedAt": "2026-12-21T07:00:34.371Z",
+          "endedAt": "2026-12-21T07:00:44.630Z",
           "input": "Issue #136: Dependency pinned to a version with a CVE (2)\nReported by: security\nBody: The lockfile pins a package version that has a published CVE.",
-          "output": {
-            "id": "run_9a821f29-b794-4ea8-a9d7-e2c357304a6a",
-            "agentId": "triage",
-            "sessionId": "session_ee415c0d-0acc-4f83-afd1-52577343af54",
-            "traceId": "trace_2511de4a-0835-4d79-9d0c-af288845abf3",
-            "content": "Recorded.",
-            "toolResults": [
-              {
-                "id": "call_136",
-                "name": "record_triage",
-                "ok": true,
-                "content": {
-                  "recorded": true,
-                  "number": 136,
-                  "label": "deps",
-                  "priority": "P2",
-                  "note": "P2 deps: Dependency pinned to a version with a CVE (2)",
-                  "at": "2026-12-21T00:32:24.497Z"
-                },
-                "metadata": {
-                  "durationMs": 0
-                }
-              }
-            ],
-            "learningItems": 1,
-            "memoriesWritten": 0
-          },
-          "runtimeRunId": "run_9a821f29-b794-4ea8-a9d7-e2c357304a6a",
-          "runtimeTraceId": "trace_2511de4a-0835-4d79-9d0c-af288845abf3"
-        },
-        {
-          "nodeId": "final",
-          "kind": "output",
-          "status": "succeeded",
-          "superstep": 2,
-          "startedAt": "2026-12-21T00:32:24.501Z",
-          "endedAt": "2026-12-21T00:32:24.501Z",
-          "input": "Recorded.",
-          "output": "Recorded."
+          "error": "Model provider crew-model failed: 429 {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit\",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"50\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1797897600000\"},\"limit_source\":\"openrouter_free_tier_daily\",\"remedy_hint\":\"Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.\",\"provider_name\":null}},\"user_id\":\"user_3Ld5jt3R12XKsGffMdU2hjgO13y\"}"
         }
       ]
     },

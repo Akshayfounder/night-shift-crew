@@ -1,10 +1,10 @@
 {
-  "workflowRunId": "workflow_run_92f70d59-b6a3-486e-a92e-0083d8e696e8",
+  "workflowRunId": "workflow_run_7dc02fbf-ad22-44f2-968b-af8cc3c00011",
   "checkpoint": {
-    "id": "workflow_checkpoint_4d639ac0-b738-4327-bdce-d20cec124a96",
+    "id": "workflow_checkpoint_999a1bef-bf8f-4f0f-970e-fd5d9406822e",
     "phase": "finished",
     "superstep": 2,
-    "createdAt": "2026-12-21T00:32:24.289Z",
+    "createdAt": "2026-12-21T06:56:16.877Z",
     "completedNodeIds": [
       "input",
       "triage",
@@ -29,14 +29,14 @@
           "number": 115
         },
         "triage": {
-          "id": "run_a0fb6083-7926-4d73-bca6-7cfc9312ce29",
+          "id": "run_da6184f6-616e-46d0-8517-673aeebebba4",
           "agentId": "triage",
-          "sessionId": "session_428bb22f-08a3-4376-a3a1-db032bcb0303",
-          "traceId": "trace_d7a50fb4-5bea-48dd-8b1e-711c984a4099",
-          "content": "Recorded.",
+          "sessionId": "session_d68673df-d290-4e09-9b48-1801144423af",
+          "traceId": "trace_a692eda3-7a4b-4bc4-b437-3b3900c0a536",
+          "content": "The triage has been recorded.",
           "toolResults": [
             {
-              "id": "call_115",
+              "id": "call-c2176227-26a2-43f7-81ab-a8d3fcbe6e7e",
               "name": "record_triage",
               "ok": true,
               "content": {
@@ -44,8 +44,8 @@
                 "number": 115,
                 "label": "question",
                 "priority": "P3",
-                "note": "P3 question: Add a question: does it work offline? (1)",
-                "at": "2026-12-21T00:32:24.285Z"
+                "note": "User asks whether the app can function offline.",
+                "at": "2026-12-21T06:56:15.166Z"
               },
               "metadata": {
                 "durationMs": 0
@@ -55,7 +55,7 @@
           "learningItems": 1,
           "memoriesWritten": 0
         },
-        "final": "Recorded."
+        "final": "The triage has been recorded."
       },
       "steps": [
         {
@@ -63,8 +63,8 @@
           "kind": "input",
           "status": "succeeded",
           "superstep": 0,
-          "startedAt": "2026-12-21T00:32:24.279Z",
-          "endedAt": "2026-12-21T00:32:24.279Z",
+          "startedAt": "2026-12-21T06:56:12.227Z",
+          "endedAt": "2026-12-21T06:56:12.227Z",
           "input": {
             "number": 115
           },
@@ -77,18 +77,18 @@
           "kind": "agent",
           "status": "succeeded",
           "superstep": 1,
-          "startedAt": "2026-12-21T00:32:24.279Z",
-          "endedAt": "2026-12-21T00:32:24.288Z",
+          "startedAt": "2026-12-21T06:56:12.228Z",
+          "endedAt": "2026-12-21T06:56:16.872Z",
           "input": "Issue #115: Add a question: does it work offline? (1)\nReported by: prospect\nBody: Can the app run without a network connection at all?",
           "output": {
-            "id": "run_a0fb6083-7926-4d73-bca6-7cfc9312ce29",
+            "id": "run_da6184f6-616e-46d0-8517-673aeebebba4",
             "agentId": "triage",
-            "sessionId": "session_428bb22f-08a3-4376-a3a1-db032bcb0303",
-            "traceId": "trace_d7a50fb4-5bea-48dd-8b1e-711c984a4099",
-            "content": "Recorded.",
+            "sessionId": "session_d68673df-d290-4e09-9b48-1801144423af",
+            "traceId": "trace_a692eda3-7a4b-4bc4-b437-3b3900c0a536",
+            "content": "The triage has been recorded.",
             "toolResults": [
               {
-                "id": "call_115",
+                "id": "call-c2176227-26a2-43f7-81ab-a8d3fcbe6e7e",
                 "name": "record_triage",
                 "ok": true,
                 "content": {
@@ -96,8 +96,8 @@
                   "number": 115,
                   "label": "question",
                   "priority": "P3",
-                  "note": "P3 question: Add a question: does it work offline? (1)",
-                  "at": "2026-12-21T00:32:24.285Z"
+                  "note": "User asks whether the app can function offline.",
+                  "at": "2026-12-21T06:56:15.166Z"
                 },
                 "metadata": {
                   "durationMs": 0
@@ -107,18 +107,18 @@
             "learningItems": 1,
             "memoriesWritten": 0
           },
-          "runtimeRunId": "run_a0fb6083-7926-4d73-bca6-7cfc9312ce29",
-          "runtimeTraceId": "trace_d7a50fb4-5bea-48dd-8b1e-711c984a4099"
+          "runtimeRunId": "run_da6184f6-616e-46d0-8517-673aeebebba4",
+          "runtimeTraceId": "trace_a692eda3-7a4b-4bc4-b437-3b3900c0a536"
         },
         {
           "nodeId": "final",
           "kind": "output",
           "status": "succeeded",
           "superstep": 2,
-          "startedAt": "2026-12-21T00:32:24.289Z",
-          "endedAt": "2026-12-21T00:32:24.289Z",
-          "input": "Recorded.",
-          "output": "Recorded."
+          "startedAt": "2026-12-21T06:56:16.875Z",
+          "endedAt": "2026-12-21T06:56:16.875Z",
+          "input": "The triage has been recorded.",
+          "output": "The triage has been recorded."
         }
       ]
     },

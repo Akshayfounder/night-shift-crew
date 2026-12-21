@@ -1,23 +1,19 @@
 {
-  "workflowRunId": "workflow_run_1a53071a-7631-45ba-873c-72202b7dfc27",
+  "workflowRunId": "workflow_run_3404e5c0-2d35-4acc-b6ac-b6562088dc93",
   "checkpoint": {
-    "id": "workflow_checkpoint_7e471b40-a8d3-4a65-9ad3-c1be7434ed60",
-    "phase": "finished",
-    "superstep": 2,
-    "createdAt": "2026-12-21T00:32:24.525Z",
+    "id": "workflow_checkpoint_ba1d9ecc-6828-4c6c-9734-e579994fc08b",
+    "phase": "failed",
+    "superstep": 1,
+    "createdAt": "2026-12-21T07:01:24.824Z",
     "completedNodeIds": [
-      "input",
-      "triage",
-      "final"
+      "input"
     ],
     "scheduledNodeIds": [
       "input",
-      "triage",
-      "final"
+      "triage"
     ],
     "matchedEdgeIds": [
-      "input-triage",
-      "triage-final"
+      "input-triage"
     ],
     "nextNodeIds": [],
     "state": {
@@ -27,35 +23,7 @@
       "nodes": {
         "input": {
           "number": 139
-        },
-        "triage": {
-          "id": "run_318c8c65-26d3-493f-9cb9-e46ef6291158",
-          "agentId": "triage",
-          "sessionId": "session_33a6a7dc-1fae-4a01-98b3-51e6d51e1e4a",
-          "traceId": "trace_01bc443c-bea8-4893-a706-98e54364f9bf",
-          "content": "Recorded.",
-          "toolResults": [
-            {
-              "id": "call_139",
-              "name": "record_triage",
-              "ok": true,
-              "content": {
-                "recorded": true,
-                "number": 139,
-                "label": "docs",
-                "priority": "P3",
-                "note": "P3 docs: Typo: 'recieve' in the confirmation email (2)",
-                "at": "2026-12-21T00:32:24.522Z"
-              },
-              "metadata": {
-                "durationMs": 0
-              }
-            }
-          ],
-          "learningItems": 1,
-          "memoriesWritten": 0
-        },
-        "final": "Recorded."
+        }
       },
       "steps": [
         {
@@ -63,8 +31,8 @@
           "kind": "input",
           "status": "succeeded",
           "superstep": 0,
-          "startedAt": "2026-12-21T00:32:24.519Z",
-          "endedAt": "2026-12-21T00:32:24.519Z",
+          "startedAt": "2026-12-21T07:01:14.722Z",
+          "endedAt": "2026-12-21T07:01:14.722Z",
           "input": {
             "number": 139
           },
@@ -75,50 +43,12 @@
         {
           "nodeId": "triage",
           "kind": "agent",
-          "status": "succeeded",
+          "status": "failed",
           "superstep": 1,
-          "startedAt": "2026-12-21T00:32:24.520Z",
-          "endedAt": "2026-12-21T00:32:24.525Z",
+          "startedAt": "2026-12-21T07:01:14.722Z",
+          "endedAt": "2026-12-21T07:01:24.824Z",
           "input": "Issue #139: Typo: 'recieve' in the confirmation email (2)\nReported by: support\nBody: The confirmation email says 'recieve'.",
-          "output": {
-            "id": "run_318c8c65-26d3-493f-9cb9-e46ef6291158",
-            "agentId": "triage",
-            "sessionId": "session_33a6a7dc-1fae-4a01-98b3-51e6d51e1e4a",
-            "traceId": "trace_01bc443c-bea8-4893-a706-98e54364f9bf",
-            "content": "Recorded.",
-            "toolResults": [
-              {
-                "id": "call_139",
-                "name": "record_triage",
-                "ok": true,
-                "content": {
-                  "recorded": true,
-                  "number": 139,
-                  "label": "docs",
-                  "priority": "P3",
-                  "note": "P3 docs: Typo: 'recieve' in the confirmation email (2)",
-                  "at": "2026-12-21T00:32:24.522Z"
-                },
-                "metadata": {
-                  "durationMs": 0
-                }
-              }
-            ],
-            "learningItems": 1,
-            "memoriesWritten": 0
-          },
-          "runtimeRunId": "run_318c8c65-26d3-493f-9cb9-e46ef6291158",
-          "runtimeTraceId": "trace_01bc443c-bea8-4893-a706-98e54364f9bf"
-        },
-        {
-          "nodeId": "final",
-          "kind": "output",
-          "status": "succeeded",
-          "superstep": 2,
-          "startedAt": "2026-12-21T00:32:24.525Z",
-          "endedAt": "2026-12-21T00:32:24.525Z",
-          "input": "Recorded.",
-          "output": "Recorded."
+          "error": "Model provider crew-model failed: 429 {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit\",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"50\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1797897600000\"},\"limit_source\":\"openrouter_free_tier_daily\",\"remedy_hint\":\"Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.\",\"provider_name\":null}},\"user_id\":\"user_3Ld5jt3R12XKsGffMdU2hjgO13y\"}"
         }
       ]
     },

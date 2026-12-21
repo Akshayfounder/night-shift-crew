@@ -1,23 +1,19 @@
 {
-  "workflowRunId": "workflow_run_cad28670-3137-4329-b2d1-644def9416f6",
+  "workflowRunId": "workflow_run_4165490a-07ca-4940-b1d4-0ee9e2ecc705",
   "checkpoint": {
-    "id": "workflow_checkpoint_1d9b29b2-e7dd-4cff-87ad-68211445af29",
-    "phase": "finished",
-    "superstep": 2,
-    "createdAt": "2026-12-21T00:32:24.419Z",
+    "id": "workflow_checkpoint_96932081-e2ee-45af-abcf-6a134b8bef48",
+    "phase": "failed",
+    "superstep": 1,
+    "createdAt": "2026-12-21T06:58:51.043Z",
     "completedNodeIds": [
-      "input",
-      "triage",
-      "final"
+      "input"
     ],
     "scheduledNodeIds": [
       "input",
-      "triage",
-      "final"
+      "triage"
     ],
     "matchedEdgeIds": [
-      "input-triage",
-      "triage-final"
+      "input-triage"
     ],
     "nextNodeIds": [],
     "state": {
@@ -27,35 +23,7 @@
       "nodes": {
         "input": {
           "number": 127
-        },
-        "triage": {
-          "id": "run_6ee69dc1-624f-450e-8df5-08999ea1e4c0",
-          "agentId": "triage",
-          "sessionId": "session_38596d68-9bed-4694-9891-b01841f0aa18",
-          "traceId": "trace_36f528b9-d91b-4d8f-93db-a7b72fc9af17",
-          "content": "Recorded.",
-          "toolResults": [
-            {
-              "id": "call_127",
-              "name": "record_triage",
-              "ok": true,
-              "content": {
-                "recorded": true,
-                "number": 127,
-                "label": "performance",
-                "priority": "P2",
-                "note": "P2 performance: Login page takes 12 seconds (2)",
-                "at": "2026-12-21T00:32:24.416Z"
-              },
-              "metadata": {
-                "durationMs": 0
-              }
-            }
-          ],
-          "learningItems": 1,
-          "memoriesWritten": 0
-        },
-        "final": "Recorded."
+        }
       },
       "steps": [
         {
@@ -63,8 +31,8 @@
           "kind": "input",
           "status": "succeeded",
           "superstep": 0,
-          "startedAt": "2026-12-21T00:32:24.413Z",
-          "endedAt": "2026-12-21T00:32:24.413Z",
+          "startedAt": "2026-12-21T06:58:45.881Z",
+          "endedAt": "2026-12-21T06:58:45.881Z",
           "input": {
             "number": 127
           },
@@ -75,50 +43,12 @@
         {
           "nodeId": "triage",
           "kind": "agent",
-          "status": "succeeded",
+          "status": "failed",
           "superstep": 1,
-          "startedAt": "2026-12-21T00:32:24.413Z",
-          "endedAt": "2026-12-21T00:32:24.419Z",
+          "startedAt": "2026-12-21T06:58:45.881Z",
+          "endedAt": "2026-12-21T06:58:51.043Z",
           "input": "Issue #127: Login page takes 12 seconds (2)\nReported by: user\nBody: First load of the login page takes 12 seconds, every time, on a cold cache.",
-          "output": {
-            "id": "run_6ee69dc1-624f-450e-8df5-08999ea1e4c0",
-            "agentId": "triage",
-            "sessionId": "session_38596d68-9bed-4694-9891-b01841f0aa18",
-            "traceId": "trace_36f528b9-d91b-4d8f-93db-a7b72fc9af17",
-            "content": "Recorded.",
-            "toolResults": [
-              {
-                "id": "call_127",
-                "name": "record_triage",
-                "ok": true,
-                "content": {
-                  "recorded": true,
-                  "number": 127,
-                  "label": "performance",
-                  "priority": "P2",
-                  "note": "P2 performance: Login page takes 12 seconds (2)",
-                  "at": "2026-12-21T00:32:24.416Z"
-                },
-                "metadata": {
-                  "durationMs": 0
-                }
-              }
-            ],
-            "learningItems": 1,
-            "memoriesWritten": 0
-          },
-          "runtimeRunId": "run_6ee69dc1-624f-450e-8df5-08999ea1e4c0",
-          "runtimeTraceId": "trace_36f528b9-d91b-4d8f-93db-a7b72fc9af17"
-        },
-        {
-          "nodeId": "final",
-          "kind": "output",
-          "status": "succeeded",
-          "superstep": 2,
-          "startedAt": "2026-12-21T00:32:24.419Z",
-          "endedAt": "2026-12-21T00:32:24.419Z",
-          "input": "Recorded.",
-          "output": "Recorded."
+          "error": "Model provider crew-model failed: 429 {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit\",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"50\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1797897600000\"},\"limit_source\":\"openrouter_free_tier_daily\",\"remedy_hint\":\"Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.\",\"provider_name\":null}},\"user_id\":\"user_3Ld5jt3R12XKsGffMdU2hjgO13y\"}"
         }
       ]
     },

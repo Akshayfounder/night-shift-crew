@@ -9,6 +9,36 @@ exactly what the agents did while nobody was watching.
 
 Built for **Night Shift** (WeMakeDevs, December 2026): written with **Tirion** and run on **Omega**.
 
+
+## What the morning actually looks like
+
+The report is built from the records, not written by a model, so it cannot invent an issue or fail at 6am. It
+leads with one number and every issue carries the date it comes back:
+
+```
+# Morning report
+
+**1 issue needs you today.**
+
+## Due today
+- #118 bug P0 — Checkout double-charges when the retry fires (review 2026-12-22)
+```
+
+Each triaged issue gets a review date from its priority: P0 and P1 tomorrow, P2 in three days, P3 in a week. An
+issue that is triaged but not resolved returns to the queue on that date instead of scrolling away, which is the
+whole point of a night shift: you should be able to leave it and trust it comes back.
+
+`runs/handover.html` is the same run as one static page for someone who was not there: a maintainer view (what was
+triaged more than once, what has no record yet) and a manager view (counts by priority, what is due), both built
+from the records with no model call.
+
+## What this run did, exactly
+
+Honest version, because the log alone is easy to misread. On 21 December the crew ran from 10:09 to 12:30 IST in
+five starts with four resumes from checkpoint, each restart picking up at the issue it was on. It produced 15 real
+triage records before OpenRouter's free tier ran out for the day (50 requests), which is why the queue is not
+finished in that log. It did not run six uninterrupted hours and this README will not pretend it did.
+
 ## The quality gate is live, not a screenshot
 
 SonarQube Cloud runs **automatic analysis** on this repository: every push to `main` is analysed and the badge at

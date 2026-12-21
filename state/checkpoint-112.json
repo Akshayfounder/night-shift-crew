@@ -1,10 +1,10 @@
 {
-  "workflowRunId": "workflow_run_4142c851-9db3-4fe9-adfe-47bd86b0ceb7",
+  "workflowRunId": "workflow_run_7a97d0d4-3475-451f-b6fb-b0649cc63d05",
   "checkpoint": {
-    "id": "workflow_checkpoint_1d10c730-15e9-43af-82ab-067f067443ac",
+    "id": "workflow_checkpoint_8db5b467-1e29-40c1-95c7-5e18e49e1158",
     "phase": "finished",
     "superstep": 2,
-    "createdAt": "2026-12-21T00:32:24.253Z",
+    "createdAt": "2026-12-21T06:55:58.132Z",
     "completedNodeIds": [
       "input",
       "triage",
@@ -29,14 +29,14 @@
           "number": 112
         },
         "triage": {
-          "id": "run_467fc4d8-9f0a-4459-a922-e692b0f93dee",
+          "id": "run_cb409087-8329-4187-a742-0ad863f872cb",
           "agentId": "triage",
-          "sessionId": "session_dd5d670a-f29c-4f05-965a-c7b1ab3b6af5",
-          "traceId": "trace_beb8b25d-aafd-4099-8992-f7652f0d15c1",
-          "content": "Recorded.",
+          "sessionId": "session_df17705c-a376-43b1-9ee3-207ebb5be605",
+          "traceId": "trace_082f6cc7-fcd8-4a22-bfd8-a53dd2ea1e69",
+          "content": "The documentation example references the removed --legacy flag.",
           "toolResults": [
             {
-              "id": "call_112",
+              "id": "call-f9774b51-18df-4a20-9004-5545ab770e04",
               "name": "record_triage",
               "ok": true,
               "content": {
@@ -44,18 +44,18 @@
                 "number": 112,
                 "label": "docs",
                 "priority": "P3",
-                "note": "P3 docs: Docs example uses a removed flag (1)",
-                "at": "2026-12-21T00:32:24.249Z"
+                "note": "The documentation example references the removed --legacy flag.",
+                "at": "2026-12-21T06:55:56.837Z"
               },
               "metadata": {
-                "durationMs": 0
+                "durationMs": 1
               }
             }
           ],
           "learningItems": 1,
           "memoriesWritten": 0
         },
-        "final": "Recorded."
+        "final": "The documentation example references the removed --legacy flag."
       },
       "steps": [
         {
@@ -63,8 +63,8 @@
           "kind": "input",
           "status": "succeeded",
           "superstep": 0,
-          "startedAt": "2026-12-21T00:32:24.245Z",
-          "endedAt": "2026-12-21T00:32:24.245Z",
+          "startedAt": "2026-12-21T06:55:51.415Z",
+          "endedAt": "2026-12-21T06:55:51.415Z",
           "input": {
             "number": 112
           },
@@ -77,18 +77,18 @@
           "kind": "agent",
           "status": "succeeded",
           "superstep": 1,
-          "startedAt": "2026-12-21T00:32:24.245Z",
-          "endedAt": "2026-12-21T00:32:24.252Z",
+          "startedAt": "2026-12-21T06:55:51.415Z",
+          "endedAt": "2026-12-21T06:55:58.131Z",
           "input": "Issue #112: Docs example uses a removed flag (1)\nReported by: reader\nBody: The example passes --legacy, which no longer exists.",
           "output": {
-            "id": "run_467fc4d8-9f0a-4459-a922-e692b0f93dee",
+            "id": "run_cb409087-8329-4187-a742-0ad863f872cb",
             "agentId": "triage",
-            "sessionId": "session_dd5d670a-f29c-4f05-965a-c7b1ab3b6af5",
-            "traceId": "trace_beb8b25d-aafd-4099-8992-f7652f0d15c1",
-            "content": "Recorded.",
+            "sessionId": "session_df17705c-a376-43b1-9ee3-207ebb5be605",
+            "traceId": "trace_082f6cc7-fcd8-4a22-bfd8-a53dd2ea1e69",
+            "content": "The documentation example references the removed --legacy flag.",
             "toolResults": [
               {
-                "id": "call_112",
+                "id": "call-f9774b51-18df-4a20-9004-5545ab770e04",
                 "name": "record_triage",
                 "ok": true,
                 "content": {
@@ -96,29 +96,29 @@
                   "number": 112,
                   "label": "docs",
                   "priority": "P3",
-                  "note": "P3 docs: Docs example uses a removed flag (1)",
-                  "at": "2026-12-21T00:32:24.249Z"
+                  "note": "The documentation example references the removed --legacy flag.",
+                  "at": "2026-12-21T06:55:56.837Z"
                 },
                 "metadata": {
-                  "durationMs": 0
+                  "durationMs": 1
                 }
               }
             ],
             "learningItems": 1,
             "memoriesWritten": 0
           },
-          "runtimeRunId": "run_467fc4d8-9f0a-4459-a922-e692b0f93dee",
-          "runtimeTraceId": "trace_beb8b25d-aafd-4099-8992-f7652f0d15c1"
+          "runtimeRunId": "run_cb409087-8329-4187-a742-0ad863f872cb",
+          "runtimeTraceId": "trace_082f6cc7-fcd8-4a22-bfd8-a53dd2ea1e69"
         },
         {
           "nodeId": "final",
           "kind": "output",
           "status": "succeeded",
           "superstep": 2,
-          "startedAt": "2026-12-21T00:32:24.253Z",
-          "endedAt": "2026-12-21T00:32:24.253Z",
-          "input": "Recorded.",
-          "output": "Recorded."
+          "startedAt": "2026-12-21T06:55:58.131Z",
+          "endedAt": "2026-12-21T06:55:58.131Z",
+          "input": "The documentation example references the removed --legacy flag.",
+          "output": "The documentation example references the removed --legacy flag."
         }
       ]
     },

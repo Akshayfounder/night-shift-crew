@@ -1,0 +1,127 @@
+{
+  "workflowRunId": "workflow_run_73e38a52-4534-457d-92b4-2de67d0eb954",
+  "checkpoint": {
+    "id": "workflow_checkpoint_ea55c3d6-1188-47a3-890c-6b475181edc6",
+    "phase": "finished",
+    "superstep": 2,
+    "createdAt": "2026-12-21T00:32:24.454Z",
+    "completedNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "scheduledNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "matchedEdgeIds": [
+      "input-triage",
+      "triage-final"
+    ],
+    "nextNodeIds": [],
+    "state": {
+      "input": {
+        "number": 131
+      },
+      "nodes": {
+        "input": {
+          "number": 131
+        },
+        "triage": {
+          "id": "run_47c3dccb-5d73-4ba6-92d3-2d2a107d97d6",
+          "agentId": "triage",
+          "sessionId": "session_f3fdc98b-5fe3-42f2-811b-8af04618e137",
+          "traceId": "trace_103dce30-7124-451c-a000-4c0c02713481",
+          "content": "Recorded.",
+          "toolResults": [
+            {
+              "id": "call_131",
+              "name": "record_triage",
+              "ok": true,
+              "content": {
+                "recorded": true,
+                "number": 131,
+                "label": "performance",
+                "priority": "P2",
+                "note": "P2 performance: Memory grows until the process is killed (2)",
+                "at": "2026-12-21T00:32:24.451Z"
+              },
+              "metadata": {
+                "durationMs": 0
+              }
+            }
+          ],
+          "learningItems": 1,
+          "memoriesWritten": 0
+        },
+        "final": "Recorded."
+      },
+      "steps": [
+        {
+          "nodeId": "input",
+          "kind": "input",
+          "status": "succeeded",
+          "superstep": 0,
+          "startedAt": "2026-12-21T00:32:24.448Z",
+          "endedAt": "2026-12-21T00:32:24.448Z",
+          "input": {
+            "number": 131
+          },
+          "output": {
+            "number": 131
+          }
+        },
+        {
+          "nodeId": "triage",
+          "kind": "agent",
+          "status": "succeeded",
+          "superstep": 1,
+          "startedAt": "2026-12-21T00:32:24.448Z",
+          "endedAt": "2026-12-21T00:32:24.454Z",
+          "input": "Issue #131: Memory grows until the process is killed (2)\nReported by: sre\nBody: The worker's memory climbs about 200 MB an hour and then the OOM killer takes it.",
+          "output": {
+            "id": "run_47c3dccb-5d73-4ba6-92d3-2d2a107d97d6",
+            "agentId": "triage",
+            "sessionId": "session_f3fdc98b-5fe3-42f2-811b-8af04618e137",
+            "traceId": "trace_103dce30-7124-451c-a000-4c0c02713481",
+            "content": "Recorded.",
+            "toolResults": [
+              {
+                "id": "call_131",
+                "name": "record_triage",
+                "ok": true,
+                "content": {
+                  "recorded": true,
+                  "number": 131,
+                  "label": "performance",
+                  "priority": "P2",
+                  "note": "P2 performance: Memory grows until the process is killed (2)",
+                  "at": "2026-12-21T00:32:24.451Z"
+                },
+                "metadata": {
+                  "durationMs": 0
+                }
+              }
+            ],
+            "learningItems": 1,
+            "memoriesWritten": 0
+          },
+          "runtimeRunId": "run_47c3dccb-5d73-4ba6-92d3-2d2a107d97d6",
+          "runtimeTraceId": "trace_103dce30-7124-451c-a000-4c0c02713481"
+        },
+        {
+          "nodeId": "final",
+          "kind": "output",
+          "status": "succeeded",
+          "superstep": 2,
+          "startedAt": "2026-12-21T00:32:24.454Z",
+          "endedAt": "2026-12-21T00:32:24.454Z",
+          "input": "Recorded.",
+          "output": "Recorded."
+        }
+      ]
+    },
+    "graphFingerprint": "77ca9136b5e2da4f455c669afd18c3178a9d7f1b7a82c71f4306a12d621cbfbd"
+  }
+}

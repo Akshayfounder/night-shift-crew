@@ -1,10 +1,10 @@
 {
-  "workflowRunId": "workflow_run_257371ff-17c0-4ee1-8dac-745c7f28c87c",
+  "workflowRunId": "workflow_run_de12c6aa-6be0-411a-8d03-a621da143723",
   "checkpoint": {
-    "id": "workflow_checkpoint_93421649-e3f1-45a8-a8af-83824d221717",
+    "id": "workflow_checkpoint_e7728408-7a01-4d86-b89d-9e7786f9aeef",
     "phase": "finished",
     "superstep": 2,
-    "createdAt": "2026-12-21T00:32:24.067Z",
+    "createdAt": "2026-12-21T04:51:23.638Z",
     "completedNodeIds": [
       "input",
       "triage",
@@ -29,14 +29,14 @@
           "number": 102
         },
         "triage": {
-          "id": "run_38e3bf55-bb2e-45ed-b391-02d9a4b520ed",
+          "id": "run_7e92a682-fe7a-436d-b3e0-48550c2ecd73",
           "agentId": "triage",
-          "sessionId": "session_470cae5e-4db5-4b05-911f-165638aeb71f",
-          "traceId": "trace_e37464e3-15b8-4e54-9911-eb6d3d00da28",
+          "sessionId": "session_0337cf8f-2c27-49d4-af6e-e9c1925c90ba",
+          "traceId": "trace_37523bfd-a6df-41a3-9c6b-755c9caf61f8",
           "content": "Recorded.",
           "toolResults": [
             {
-              "id": "call_102",
+              "id": "call-eddbeaee-e421-485c-99a8-155e4fabc94e",
               "name": "record_triage",
               "ok": true,
               "content": {
@@ -44,11 +44,11 @@
                 "number": 102,
                 "label": "docs",
                 "priority": "P3",
-                "note": "P3 docs: Typo in the setup README (1)",
-                "at": "2026-12-21T00:32:24.044Z"
+                "note": "README typo: step 3 shows `npm run start` while the script is `npm start`.",
+                "at": "2026-12-21T04:51:17.892Z"
               },
               "metadata": {
-                "durationMs": 0
+                "durationMs": 1
               }
             }
           ],
@@ -63,8 +63,8 @@
           "kind": "input",
           "status": "succeeded",
           "superstep": 0,
-          "startedAt": "2026-12-21T00:32:24.037Z",
-          "endedAt": "2026-12-21T00:32:24.037Z",
+          "startedAt": "2026-12-21T04:51:15.086Z",
+          "endedAt": "2026-12-21T04:51:15.088Z",
           "input": {
             "number": 102
           },
@@ -77,18 +77,18 @@
           "kind": "agent",
           "status": "succeeded",
           "superstep": 1,
-          "startedAt": "2026-12-21T00:32:24.037Z",
-          "endedAt": "2026-12-21T00:32:24.064Z",
+          "startedAt": "2026-12-21T04:51:15.090Z",
+          "endedAt": "2026-12-21T04:51:23.636Z",
           "input": "Issue #102: Typo in the setup README (1)\nReported by: reader\nBody: Step 3 says `npm run start` but the script is `npm start`.",
           "output": {
-            "id": "run_38e3bf55-bb2e-45ed-b391-02d9a4b520ed",
+            "id": "run_7e92a682-fe7a-436d-b3e0-48550c2ecd73",
             "agentId": "triage",
-            "sessionId": "session_470cae5e-4db5-4b05-911f-165638aeb71f",
-            "traceId": "trace_e37464e3-15b8-4e54-9911-eb6d3d00da28",
+            "sessionId": "session_0337cf8f-2c27-49d4-af6e-e9c1925c90ba",
+            "traceId": "trace_37523bfd-a6df-41a3-9c6b-755c9caf61f8",
             "content": "Recorded.",
             "toolResults": [
               {
-                "id": "call_102",
+                "id": "call-eddbeaee-e421-485c-99a8-155e4fabc94e",
                 "name": "record_triage",
                 "ok": true,
                 "content": {
@@ -96,27 +96,27 @@
                   "number": 102,
                   "label": "docs",
                   "priority": "P3",
-                  "note": "P3 docs: Typo in the setup README (1)",
-                  "at": "2026-12-21T00:32:24.044Z"
+                  "note": "README typo: step 3 shows `npm run start` while the script is `npm start`.",
+                  "at": "2026-12-21T04:51:17.892Z"
                 },
                 "metadata": {
-                  "durationMs": 0
+                  "durationMs": 1
                 }
               }
             ],
             "learningItems": 1,
             "memoriesWritten": 0
           },
-          "runtimeRunId": "run_38e3bf55-bb2e-45ed-b391-02d9a4b520ed",
-          "runtimeTraceId": "trace_e37464e3-15b8-4e54-9911-eb6d3d00da28"
+          "runtimeRunId": "run_7e92a682-fe7a-436d-b3e0-48550c2ecd73",
+          "runtimeTraceId": "trace_37523bfd-a6df-41a3-9c6b-755c9caf61f8"
         },
         {
           "nodeId": "final",
           "kind": "output",
           "status": "succeeded",
           "superstep": 2,
-          "startedAt": "2026-12-21T00:32:24.066Z",
-          "endedAt": "2026-12-21T00:32:24.066Z",
+          "startedAt": "2026-12-21T04:51:23.637Z",
+          "endedAt": "2026-12-21T04:51:23.637Z",
           "input": "Recorded.",
           "output": "Recorded."
         }

@@ -1,23 +1,19 @@
 {
-  "workflowRunId": "workflow_run_87726b44-631b-402a-b863-353e6f300f32",
+  "workflowRunId": "workflow_run_4f1a7e71-48ce-4e73-8f16-f136bd5d6fbb",
   "checkpoint": {
-    "id": "workflow_checkpoint_93ea1837-ee7d-45ff-8b7a-2f40559c3ef9",
-    "phase": "finished",
-    "superstep": 2,
-    "createdAt": "2026-12-21T00:32:24.390Z",
+    "id": "workflow_checkpoint_d0cb46bd-e4ef-4cfe-88f4-fbe772b71556",
+    "phase": "failed",
+    "superstep": 1,
+    "createdAt": "2026-12-21T06:58:18.275Z",
     "completedNodeIds": [
-      "input",
-      "triage",
-      "final"
+      "input"
     ],
     "scheduledNodeIds": [
       "input",
-      "triage",
-      "final"
+      "triage"
     ],
     "matchedEdgeIds": [
-      "input-triage",
-      "triage-final"
+      "input-triage"
     ],
     "nextNodeIds": [],
     "state": {
@@ -27,35 +23,7 @@
       "nodes": {
         "input": {
           "number": 124
-        },
-        "triage": {
-          "id": "run_99612f61-7825-4684-91b7-268a3996edb6",
-          "agentId": "triage",
-          "sessionId": "session_32f37ef2-90fb-4661-8307-c4d156b306f9",
-          "traceId": "trace_2f66d0af-1418-4af7-8d2d-05c5060e7ef2",
-          "content": "Recorded.",
-          "toolResults": [
-            {
-              "id": "call_124",
-              "name": "record_triage",
-              "ok": true,
-              "content": {
-                "recorded": true,
-                "number": 124,
-                "label": "bug",
-                "priority": "P2",
-                "note": "P2 bug: Export to CSV loses the last row (2)",
-                "at": "2026-12-21T00:32:24.387Z"
-              },
-              "metadata": {
-                "durationMs": 0
-              }
-            }
-          ],
-          "learningItems": 1,
-          "memoriesWritten": 0
-        },
-        "final": "Recorded."
+        }
       },
       "steps": [
         {
@@ -63,8 +31,8 @@
           "kind": "input",
           "status": "succeeded",
           "superstep": 0,
-          "startedAt": "2026-12-21T00:32:24.384Z",
-          "endedAt": "2026-12-21T00:32:24.384Z",
+          "startedAt": "2026-12-21T06:58:02.549Z",
+          "endedAt": "2026-12-21T06:58:02.549Z",
           "input": {
             "number": 124
           },
@@ -75,50 +43,12 @@
         {
           "nodeId": "triage",
           "kind": "agent",
-          "status": "succeeded",
+          "status": "failed",
           "superstep": 1,
-          "startedAt": "2026-12-21T00:32:24.384Z",
-          "endedAt": "2026-12-21T00:32:24.390Z",
+          "startedAt": "2026-12-21T06:58:02.549Z",
+          "endedAt": "2026-12-21T06:58:18.275Z",
           "input": "Issue #124: Export to CSV loses the last row (2)\nReported by: analyst\nBody: Every export is missing the final record. Visible with more than 10 rows.",
-          "output": {
-            "id": "run_99612f61-7825-4684-91b7-268a3996edb6",
-            "agentId": "triage",
-            "sessionId": "session_32f37ef2-90fb-4661-8307-c4d156b306f9",
-            "traceId": "trace_2f66d0af-1418-4af7-8d2d-05c5060e7ef2",
-            "content": "Recorded.",
-            "toolResults": [
-              {
-                "id": "call_124",
-                "name": "record_triage",
-                "ok": true,
-                "content": {
-                  "recorded": true,
-                  "number": 124,
-                  "label": "bug",
-                  "priority": "P2",
-                  "note": "P2 bug: Export to CSV loses the last row (2)",
-                  "at": "2026-12-21T00:32:24.387Z"
-                },
-                "metadata": {
-                  "durationMs": 0
-                }
-              }
-            ],
-            "learningItems": 1,
-            "memoriesWritten": 0
-          },
-          "runtimeRunId": "run_99612f61-7825-4684-91b7-268a3996edb6",
-          "runtimeTraceId": "trace_2f66d0af-1418-4af7-8d2d-05c5060e7ef2"
-        },
-        {
-          "nodeId": "final",
-          "kind": "output",
-          "status": "succeeded",
-          "superstep": 2,
-          "startedAt": "2026-12-21T00:32:24.390Z",
-          "endedAt": "2026-12-21T00:32:24.390Z",
-          "input": "Recorded.",
-          "output": "Recorded."
+          "error": "Model provider crew-model failed: 429 {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit\",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"50\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1797897600000\"},\"limit_source\":\"openrouter_free_tier_daily\",\"remedy_hint\":\"Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.\",\"provider_name\":null}},\"user_id\":\"user_3Ld5jt3R12XKsGffMdU2hjgO13y\"}"
         }
       ]
     },

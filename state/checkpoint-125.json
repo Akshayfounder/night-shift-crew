@@ -1,23 +1,19 @@
 {
-  "workflowRunId": "workflow_run_89ba81f8-d613-4da5-b65f-a9485760ddd6",
+  "workflowRunId": "workflow_run_956d21ae-0d99-44c9-a467-8cd0ea2a1310",
   "checkpoint": {
-    "id": "workflow_checkpoint_dfa5201c-8599-47eb-8f5a-84f773278f9c",
-    "phase": "finished",
-    "superstep": 2,
-    "createdAt": "2026-12-21T00:32:24.402Z",
+    "id": "workflow_checkpoint_58b71a2f-bccb-427e-bdba-887cb4e55fae",
+    "phase": "failed",
+    "superstep": 1,
+    "createdAt": "2026-12-21T06:58:35.337Z",
     "completedNodeIds": [
-      "input",
-      "triage",
-      "final"
+      "input"
     ],
     "scheduledNodeIds": [
       "input",
-      "triage",
-      "final"
+      "triage"
     ],
     "matchedEdgeIds": [
-      "input-triage",
-      "triage-final"
+      "input-triage"
     ],
     "nextNodeIds": [],
     "state": {
@@ -27,35 +23,7 @@
       "nodes": {
         "input": {
           "number": 125
-        },
-        "triage": {
-          "id": "run_397c0ea1-0642-4867-9694-2308b1052233",
-          "agentId": "triage",
-          "sessionId": "session_0846f71c-6e72-4744-ab98-c4720b6a14b6",
-          "traceId": "trace_631c9875-d19a-4400-84cf-3245420d2466",
-          "content": "Recorded.",
-          "toolResults": [
-            {
-              "id": "call_125",
-              "name": "record_triage",
-              "ok": true,
-              "content": {
-                "recorded": true,
-                "number": 125,
-                "label": "security",
-                "priority": "P0",
-                "note": "P0 security: API key printed in the error page (2)",
-                "at": "2026-12-21T00:32:24.398Z"
-              },
-              "metadata": {
-                "durationMs": 0
-              }
-            }
-          ],
-          "learningItems": 1,
-          "memoriesWritten": 0
-        },
-        "final": "Recorded."
+        }
       },
       "steps": [
         {
@@ -63,8 +31,8 @@
           "kind": "input",
           "status": "succeeded",
           "superstep": 0,
-          "startedAt": "2026-12-21T00:32:24.392Z",
-          "endedAt": "2026-12-21T00:32:24.392Z",
+          "startedAt": "2026-12-21T06:58:18.278Z",
+          "endedAt": "2026-12-21T06:58:18.278Z",
           "input": {
             "number": 125
           },
@@ -75,50 +43,12 @@
         {
           "nodeId": "triage",
           "kind": "agent",
-          "status": "succeeded",
+          "status": "failed",
           "superstep": 1,
-          "startedAt": "2026-12-21T00:32:24.392Z",
-          "endedAt": "2026-12-21T00:32:24.401Z",
+          "startedAt": "2026-12-21T06:58:18.279Z",
+          "endedAt": "2026-12-21T06:58:35.337Z",
           "input": "Issue #125: API key printed in the error page (2)\nReported by: security\nBody: When a request fails the full Authorization header is shown in the HTML error. That leaks the key.",
-          "output": {
-            "id": "run_397c0ea1-0642-4867-9694-2308b1052233",
-            "agentId": "triage",
-            "sessionId": "session_0846f71c-6e72-4744-ab98-c4720b6a14b6",
-            "traceId": "trace_631c9875-d19a-4400-84cf-3245420d2466",
-            "content": "Recorded.",
-            "toolResults": [
-              {
-                "id": "call_125",
-                "name": "record_triage",
-                "ok": true,
-                "content": {
-                  "recorded": true,
-                  "number": 125,
-                  "label": "security",
-                  "priority": "P0",
-                  "note": "P0 security: API key printed in the error page (2)",
-                  "at": "2026-12-21T00:32:24.398Z"
-                },
-                "metadata": {
-                  "durationMs": 0
-                }
-              }
-            ],
-            "learningItems": 1,
-            "memoriesWritten": 0
-          },
-          "runtimeRunId": "run_397c0ea1-0642-4867-9694-2308b1052233",
-          "runtimeTraceId": "trace_631c9875-d19a-4400-84cf-3245420d2466"
-        },
-        {
-          "nodeId": "final",
-          "kind": "output",
-          "status": "succeeded",
-          "superstep": 2,
-          "startedAt": "2026-12-21T00:32:24.401Z",
-          "endedAt": "2026-12-21T00:32:24.401Z",
-          "input": "Recorded.",
-          "output": "Recorded."
+          "error": "Model provider crew-model failed: 429 {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit\",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"50\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1797897600000\"},\"limit_source\":\"openrouter_free_tier_daily\",\"remedy_hint\":\"Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.\",\"provider_name\":null}},\"user_id\":\"user_3Ld5jt3R12XKsGffMdU2hjgO13y\"}"
         }
       ]
     },

@@ -1,0 +1,127 @@
+{
+  "workflowRunId": "workflow_run_cad28670-3137-4329-b2d1-644def9416f6",
+  "checkpoint": {
+    "id": "workflow_checkpoint_1d9b29b2-e7dd-4cff-87ad-68211445af29",
+    "phase": "finished",
+    "superstep": 2,
+    "createdAt": "2026-12-21T00:32:24.419Z",
+    "completedNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "scheduledNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "matchedEdgeIds": [
+      "input-triage",
+      "triage-final"
+    ],
+    "nextNodeIds": [],
+    "state": {
+      "input": {
+        "number": 127
+      },
+      "nodes": {
+        "input": {
+          "number": 127
+        },
+        "triage": {
+          "id": "run_6ee69dc1-624f-450e-8df5-08999ea1e4c0",
+          "agentId": "triage",
+          "sessionId": "session_38596d68-9bed-4694-9891-b01841f0aa18",
+          "traceId": "trace_36f528b9-d91b-4d8f-93db-a7b72fc9af17",
+          "content": "Recorded.",
+          "toolResults": [
+            {
+              "id": "call_127",
+              "name": "record_triage",
+              "ok": true,
+              "content": {
+                "recorded": true,
+                "number": 127,
+                "label": "performance",
+                "priority": "P2",
+                "note": "P2 performance: Login page takes 12 seconds (2)",
+                "at": "2026-12-21T00:32:24.416Z"
+              },
+              "metadata": {
+                "durationMs": 0
+              }
+            }
+          ],
+          "learningItems": 1,
+          "memoriesWritten": 0
+        },
+        "final": "Recorded."
+      },
+      "steps": [
+        {
+          "nodeId": "input",
+          "kind": "input",
+          "status": "succeeded",
+          "superstep": 0,
+          "startedAt": "2026-12-21T00:32:24.413Z",
+          "endedAt": "2026-12-21T00:32:24.413Z",
+          "input": {
+            "number": 127
+          },
+          "output": {
+            "number": 127
+          }
+        },
+        {
+          "nodeId": "triage",
+          "kind": "agent",
+          "status": "succeeded",
+          "superstep": 1,
+          "startedAt": "2026-12-21T00:32:24.413Z",
+          "endedAt": "2026-12-21T00:32:24.419Z",
+          "input": "Issue #127: Login page takes 12 seconds (2)\nReported by: user\nBody: First load of the login page takes 12 seconds, every time, on a cold cache.",
+          "output": {
+            "id": "run_6ee69dc1-624f-450e-8df5-08999ea1e4c0",
+            "agentId": "triage",
+            "sessionId": "session_38596d68-9bed-4694-9891-b01841f0aa18",
+            "traceId": "trace_36f528b9-d91b-4d8f-93db-a7b72fc9af17",
+            "content": "Recorded.",
+            "toolResults": [
+              {
+                "id": "call_127",
+                "name": "record_triage",
+                "ok": true,
+                "content": {
+                  "recorded": true,
+                  "number": 127,
+                  "label": "performance",
+                  "priority": "P2",
+                  "note": "P2 performance: Login page takes 12 seconds (2)",
+                  "at": "2026-12-21T00:32:24.416Z"
+                },
+                "metadata": {
+                  "durationMs": 0
+                }
+              }
+            ],
+            "learningItems": 1,
+            "memoriesWritten": 0
+          },
+          "runtimeRunId": "run_6ee69dc1-624f-450e-8df5-08999ea1e4c0",
+          "runtimeTraceId": "trace_36f528b9-d91b-4d8f-93db-a7b72fc9af17"
+        },
+        {
+          "nodeId": "final",
+          "kind": "output",
+          "status": "succeeded",
+          "superstep": 2,
+          "startedAt": "2026-12-21T00:32:24.419Z",
+          "endedAt": "2026-12-21T00:32:24.419Z",
+          "input": "Recorded.",
+          "output": "Recorded."
+        }
+      ]
+    },
+    "graphFingerprint": "d66c7dd476bfcab22739f767c72bcdb8a4b9170f119db883f48fa3254fa51e07"
+  }
+}

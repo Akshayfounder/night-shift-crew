@@ -1,10 +1,10 @@
 {
-  "workflowRunId": "workflow_run_1ecff337-357e-48c8-aff1-fe1955c6355c",
+  "workflowRunId": "workflow_run_193702d9-a208-4537-b49d-b7878ba29657",
   "checkpoint": {
-    "id": "workflow_checkpoint_ee2b5204-edc6-4249-aca0-2e0ecda20215",
+    "id": "workflow_checkpoint_ee911ece-20fc-4486-b3bd-6043ece4912e",
     "phase": "finished",
     "superstep": 2,
-    "createdAt": "2026-12-21T00:32:24.145Z",
+    "createdAt": "2026-12-21T05:53:24.136Z",
     "completedNodeIds": [
       "input",
       "triage",
@@ -29,23 +29,23 @@
           "number": 104
         },
         "triage": {
-          "id": "run_26da5ca7-de1b-4f60-847f-eb4ff057da6a",
+          "id": "run_fe2db271-e1ef-4051-919e-ef70c8962248",
           "agentId": "triage",
-          "sessionId": "session_3363e091-0dc6-4717-8783-61649a8d86cd",
-          "traceId": "trace_4f6e70c9-6e07-4d0a-bc6f-eb904b262988",
-          "content": "Recorded.",
+          "sessionId": "session_76aa9726-a094-4621-8d9a-8b2aa9f76a94",
+          "traceId": "trace_0149700f-ea2f-4635-9e23-7dc0d199e1e8",
+          "content": "Export to CSV is missing the last row when more than 10 rows are present.",
           "toolResults": [
             {
-              "id": "call_104",
+              "id": "call-e4bd8f99-2091-4553-aba8-47386e1b3ff7",
               "name": "record_triage",
               "ok": true,
               "content": {
                 "recorded": true,
                 "number": 104,
                 "label": "bug",
-                "priority": "P2",
-                "note": "P2 bug: Export to CSV loses the last row (1)",
-                "at": "2026-12-21T00:32:24.133Z"
+                "priority": "P1",
+                "note": "Export to CSV is missing the last row when more than 10 rows are present.",
+                "at": "2026-12-21T05:53:21.874Z"
               },
               "metadata": {
                 "durationMs": 0
@@ -55,7 +55,7 @@
           "learningItems": 1,
           "memoriesWritten": 0
         },
-        "final": "Recorded."
+        "final": "Export to CSV is missing the last row when more than 10 rows are present."
       },
       "steps": [
         {
@@ -63,8 +63,8 @@
           "kind": "input",
           "status": "succeeded",
           "superstep": 0,
-          "startedAt": "2026-12-21T00:32:24.123Z",
-          "endedAt": "2026-12-21T00:32:24.123Z",
+          "startedAt": "2026-12-21T05:53:13.898Z",
+          "endedAt": "2026-12-21T05:53:13.898Z",
           "input": {
             "number": 104
           },
@@ -77,27 +77,27 @@
           "kind": "agent",
           "status": "succeeded",
           "superstep": 1,
-          "startedAt": "2026-12-21T00:32:24.124Z",
-          "endedAt": "2026-12-21T00:32:24.144Z",
+          "startedAt": "2026-12-21T05:53:13.899Z",
+          "endedAt": "2026-12-21T05:53:24.134Z",
           "input": "Issue #104: Export to CSV loses the last row (1)\nReported by: analyst\nBody: Every export is missing the final record. Visible with more than 10 rows.",
           "output": {
-            "id": "run_26da5ca7-de1b-4f60-847f-eb4ff057da6a",
+            "id": "run_fe2db271-e1ef-4051-919e-ef70c8962248",
             "agentId": "triage",
-            "sessionId": "session_3363e091-0dc6-4717-8783-61649a8d86cd",
-            "traceId": "trace_4f6e70c9-6e07-4d0a-bc6f-eb904b262988",
-            "content": "Recorded.",
+            "sessionId": "session_76aa9726-a094-4621-8d9a-8b2aa9f76a94",
+            "traceId": "trace_0149700f-ea2f-4635-9e23-7dc0d199e1e8",
+            "content": "Export to CSV is missing the last row when more than 10 rows are present.",
             "toolResults": [
               {
-                "id": "call_104",
+                "id": "call-e4bd8f99-2091-4553-aba8-47386e1b3ff7",
                 "name": "record_triage",
                 "ok": true,
                 "content": {
                   "recorded": true,
                   "number": 104,
                   "label": "bug",
-                  "priority": "P2",
-                  "note": "P2 bug: Export to CSV loses the last row (1)",
-                  "at": "2026-12-21T00:32:24.133Z"
+                  "priority": "P1",
+                  "note": "Export to CSV is missing the last row when more than 10 rows are present.",
+                  "at": "2026-12-21T05:53:21.874Z"
                 },
                 "metadata": {
                   "durationMs": 0
@@ -107,18 +107,18 @@
             "learningItems": 1,
             "memoriesWritten": 0
           },
-          "runtimeRunId": "run_26da5ca7-de1b-4f60-847f-eb4ff057da6a",
-          "runtimeTraceId": "trace_4f6e70c9-6e07-4d0a-bc6f-eb904b262988"
+          "runtimeRunId": "run_fe2db271-e1ef-4051-919e-ef70c8962248",
+          "runtimeTraceId": "trace_0149700f-ea2f-4635-9e23-7dc0d199e1e8"
         },
         {
           "nodeId": "final",
           "kind": "output",
           "status": "succeeded",
           "superstep": 2,
-          "startedAt": "2026-12-21T00:32:24.145Z",
-          "endedAt": "2026-12-21T00:32:24.145Z",
-          "input": "Recorded.",
-          "output": "Recorded."
+          "startedAt": "2026-12-21T05:53:24.135Z",
+          "endedAt": "2026-12-21T05:53:24.135Z",
+          "input": "Export to CSV is missing the last row when more than 10 rows are present.",
+          "output": "Export to CSV is missing the last row when more than 10 rows are present."
         }
       ]
     },

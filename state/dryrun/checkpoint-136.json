@@ -1,0 +1,127 @@
+{
+  "workflowRunId": "workflow_run_489028f8-3f6c-4a99-ab41-2b69f5b9757a",
+  "checkpoint": {
+    "id": "workflow_checkpoint_f4ff0b97-071a-4cab-994e-956c2a3918ba",
+    "phase": "finished",
+    "superstep": 2,
+    "createdAt": "2026-12-21T00:32:24.501Z",
+    "completedNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "scheduledNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "matchedEdgeIds": [
+      "input-triage",
+      "triage-final"
+    ],
+    "nextNodeIds": [],
+    "state": {
+      "input": {
+        "number": 136
+      },
+      "nodes": {
+        "input": {
+          "number": 136
+        },
+        "triage": {
+          "id": "run_9a821f29-b794-4ea8-a9d7-e2c357304a6a",
+          "agentId": "triage",
+          "sessionId": "session_ee415c0d-0acc-4f83-afd1-52577343af54",
+          "traceId": "trace_2511de4a-0835-4d79-9d0c-af288845abf3",
+          "content": "Recorded.",
+          "toolResults": [
+            {
+              "id": "call_136",
+              "name": "record_triage",
+              "ok": true,
+              "content": {
+                "recorded": true,
+                "number": 136,
+                "label": "deps",
+                "priority": "P2",
+                "note": "P2 deps: Dependency pinned to a version with a CVE (2)",
+                "at": "2026-12-21T00:32:24.497Z"
+              },
+              "metadata": {
+                "durationMs": 0
+              }
+            }
+          ],
+          "learningItems": 1,
+          "memoriesWritten": 0
+        },
+        "final": "Recorded."
+      },
+      "steps": [
+        {
+          "nodeId": "input",
+          "kind": "input",
+          "status": "succeeded",
+          "superstep": 0,
+          "startedAt": "2026-12-21T00:32:24.494Z",
+          "endedAt": "2026-12-21T00:32:24.494Z",
+          "input": {
+            "number": 136
+          },
+          "output": {
+            "number": 136
+          }
+        },
+        {
+          "nodeId": "triage",
+          "kind": "agent",
+          "status": "succeeded",
+          "superstep": 1,
+          "startedAt": "2026-12-21T00:32:24.495Z",
+          "endedAt": "2026-12-21T00:32:24.500Z",
+          "input": "Issue #136: Dependency pinned to a version with a CVE (2)\nReported by: security\nBody: The lockfile pins a package version that has a published CVE.",
+          "output": {
+            "id": "run_9a821f29-b794-4ea8-a9d7-e2c357304a6a",
+            "agentId": "triage",
+            "sessionId": "session_ee415c0d-0acc-4f83-afd1-52577343af54",
+            "traceId": "trace_2511de4a-0835-4d79-9d0c-af288845abf3",
+            "content": "Recorded.",
+            "toolResults": [
+              {
+                "id": "call_136",
+                "name": "record_triage",
+                "ok": true,
+                "content": {
+                  "recorded": true,
+                  "number": 136,
+                  "label": "deps",
+                  "priority": "P2",
+                  "note": "P2 deps: Dependency pinned to a version with a CVE (2)",
+                  "at": "2026-12-21T00:32:24.497Z"
+                },
+                "metadata": {
+                  "durationMs": 0
+                }
+              }
+            ],
+            "learningItems": 1,
+            "memoriesWritten": 0
+          },
+          "runtimeRunId": "run_9a821f29-b794-4ea8-a9d7-e2c357304a6a",
+          "runtimeTraceId": "trace_2511de4a-0835-4d79-9d0c-af288845abf3"
+        },
+        {
+          "nodeId": "final",
+          "kind": "output",
+          "status": "succeeded",
+          "superstep": 2,
+          "startedAt": "2026-12-21T00:32:24.501Z",
+          "endedAt": "2026-12-21T00:32:24.501Z",
+          "input": "Recorded.",
+          "output": "Recorded."
+        }
+      ]
+    },
+    "graphFingerprint": "bb8155863c446d52089b3bc504b0874178ccdaaee75502916d6e02f9da3aa671"
+  }
+}
