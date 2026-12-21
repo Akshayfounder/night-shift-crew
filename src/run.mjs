@@ -120,6 +120,8 @@ async function main() {
 
       try {
         await triageOne({ model, issue, stateDir: STATE, onEvent: checkpointSaver(issue.number), resumeCheckpoint: resume?.checkpoint });
+        const recorded = loadRecords().some((row) => row.number === issue.number);
+        if (!recorded) throw new Error("no triage record was written: the model finished without calling record_triage");
         writeJsonAtomic(PROGRESS, { nextIndex: index + 1, startedAt: progress.startedAt });
         log(`done #${issue.number} (${index + 1}/${issues.length})`);
       } catch (error) {
