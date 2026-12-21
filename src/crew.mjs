@@ -203,6 +203,7 @@ export function handoverPage(records, issues = [], today = new Date().toISOStrin
  body{font:16px/1.5 system-ui,sans-serif;margin:2rem auto;max-width:60rem;padding:0 1rem;color:#111}
  h1{font-size:1.5rem;margin-bottom:.25rem} .big{font-size:2.5rem;font-weight:700;margin:.5rem 0}
  table{border-collapse:collapse;width:100%;margin:1rem 0} th,td{border-bottom:1px solid #ddd;padding:.4rem;text-align:left;font-size:.9rem}
+ td:last-child,th:last-child{white-space:nowrap;width:6.5rem}
  .muted{color:#666} .two{display:flex;gap:2rem;flex-wrap:wrap} .two>div{flex:1 1 18rem}
 </style></head><body>
 <h1>Night shift handover</h1>

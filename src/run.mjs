@@ -98,7 +98,8 @@ async function main() {
   mkdirSync(RUNS, { recursive: true });
   mkdirSync(STATE, { recursive: true });
 
-  const issues = reportOnly ? [] : loadInbox();
+  const issues = loadInbox();
+  const queue = reportOnly ? [] : issues;
   const intervalMs = Number(env("INTERVAL_MINUTES", "10")) * 60_000;
   const durationMs = Number(env("DURATION_HOURS", "6")) * 3_600_000;
   const startedAt = Date.now();
@@ -106,15 +107,15 @@ async function main() {
 
   // --report-only builds the report from the records, so it must not need a model or a key at all.
   const { model, close } = reportOnly ? { model: null, close: null } : await pickModel();
-  log(`start nextIndex=${progress.nextIndex} of ${issues.length} interval=${intervalMs / 60_000}m dryRun=${dryRun}`);
+  log(`start nextIndex=${progress.nextIndex} of ${queue.length} interval=${intervalMs / 60_000}m dryRun=${dryRun}`);
 
   try {
-    for (let index = progress.nextIndex; index < issues.length; index += 1) {
+    for (let index = progress.nextIndex; index < queue.length; index += 1) {
       if (!once && Date.now() - startedAt > durationMs) {
         log(`duration reached after ${issues[index - 1] ? `#${issues[index - 1].number}` : "no issue"}`);
         break;
       }
-      const issue = issues[index];
+      const issue = queue[index];
       const checkpointFile = join(STATE, `checkpoint-${issue.number}.json`);
       const resume = existsSync(checkpointFile) ? readJson(checkpointFile, null) : null;
       if (resume) log(`resume #${issue.number} from checkpoint superstep=${resume.checkpoint?.superstep ?? "?"}`);
@@ -124,13 +125,13 @@ async function main() {
         const recorded = loadRecords().some((row) => row.number === issue.number);
         if (!recorded) throw new Error("no triage record was written: the model finished without calling record_triage");
         writeJsonAtomic(PROGRESS, { nextIndex: index + 1, startedAt: progress.startedAt });
-        log(`done #${issue.number} (${index + 1}/${issues.length})`);
+        log(`done #${issue.number} (${index + 1}/${queue.length})`);
       } catch (error) {
         log(`fail #${issue.number}: ${error.message}`);
         if (once) throw error;
       }
       if (once) break;
-      if (index < issues.length - 1) await new Promise((resolve) => setTimeout(resolve, intervalMs));
+      if (index < queue.length - 1) await new Promise((resolve) => setTimeout(resolve, intervalMs));
     }
 
     const records = loadRecords();
