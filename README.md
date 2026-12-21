@@ -1,5 +1,7 @@
 # Night Shift Crew
 
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=Akshayfounder_night-shift-crew&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=Akshayfounder_night-shift-crew)
+
 A two-agent crew that takes one boring developer job and does it overnight: **triaging incoming
 issue reports**. You go to sleep with a queue. You wake up with every issue labelled, prioritised
 and summarised, a morning report that says what actually needs you today, and a log that shows
