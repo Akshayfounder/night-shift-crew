@@ -1,0 +1,127 @@
+{
+  "workflowRunId": "workflow_run_b0b677d7-16b6-4f1d-a30a-af843d1f3cdb",
+  "checkpoint": {
+    "id": "workflow_checkpoint_ea190b74-b502-4846-a6e6-303e1cab174b",
+    "phase": "finished",
+    "superstep": 2,
+    "createdAt": "2026-12-21T00:32:24.265Z",
+    "completedNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "scheduledNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "matchedEdgeIds": [
+      "input-triage",
+      "triage-final"
+    ],
+    "nextNodeIds": [],
+    "state": {
+      "input": {
+        "number": 113
+      },
+      "nodes": {
+        "input": {
+          "number": 113
+        },
+        "triage": {
+          "id": "run_7003b84e-6651-4169-9241-f4813d4a78fb",
+          "agentId": "triage",
+          "sessionId": "session_005ed593-730d-481c-b0fa-9a83db0022e9",
+          "traceId": "trace_32d0857b-c750-46da-a463-de381b67a33c",
+          "content": "Recorded.",
+          "toolResults": [
+            {
+              "id": "call_113",
+              "name": "record_triage",
+              "ok": true,
+              "content": {
+                "recorded": true,
+                "number": 113,
+                "label": "bug",
+                "priority": "P0",
+                "note": "P0 bug: Data loss when two tabs edit the same note (1)",
+                "at": "2026-12-21T00:32:24.258Z"
+              },
+              "metadata": {
+                "durationMs": 0
+              }
+            }
+          ],
+          "learningItems": 1,
+          "memoriesWritten": 0
+        },
+        "final": "Recorded."
+      },
+      "steps": [
+        {
+          "nodeId": "input",
+          "kind": "input",
+          "status": "succeeded",
+          "superstep": 0,
+          "startedAt": "2026-12-21T00:32:24.255Z",
+          "endedAt": "2026-12-21T00:32:24.255Z",
+          "input": {
+            "number": 113
+          },
+          "output": {
+            "number": 113
+          }
+        },
+        {
+          "nodeId": "triage",
+          "kind": "agent",
+          "status": "succeeded",
+          "superstep": 1,
+          "startedAt": "2026-12-21T00:32:24.255Z",
+          "endedAt": "2026-12-21T00:32:24.263Z",
+          "input": "Issue #113: Data loss when two tabs edit the same note (1)\nReported by: user\nBody: The second tab overwrites the first without a warning.",
+          "output": {
+            "id": "run_7003b84e-6651-4169-9241-f4813d4a78fb",
+            "agentId": "triage",
+            "sessionId": "session_005ed593-730d-481c-b0fa-9a83db0022e9",
+            "traceId": "trace_32d0857b-c750-46da-a463-de381b67a33c",
+            "content": "Recorded.",
+            "toolResults": [
+              {
+                "id": "call_113",
+                "name": "record_triage",
+                "ok": true,
+                "content": {
+                  "recorded": true,
+                  "number": 113,
+                  "label": "bug",
+                  "priority": "P0",
+                  "note": "P0 bug: Data loss when two tabs edit the same note (1)",
+                  "at": "2026-12-21T00:32:24.258Z"
+                },
+                "metadata": {
+                  "durationMs": 0
+                }
+              }
+            ],
+            "learningItems": 1,
+            "memoriesWritten": 0
+          },
+          "runtimeRunId": "run_7003b84e-6651-4169-9241-f4813d4a78fb",
+          "runtimeTraceId": "trace_32d0857b-c750-46da-a463-de381b67a33c"
+        },
+        {
+          "nodeId": "final",
+          "kind": "output",
+          "status": "succeeded",
+          "superstep": 2,
+          "startedAt": "2026-12-21T00:32:24.264Z",
+          "endedAt": "2026-12-21T00:32:24.264Z",
+          "input": "Recorded.",
+          "output": "Recorded."
+        }
+      ]
+    },
+    "graphFingerprint": "66eb38a534ee8ea72fbfdafb32fe283aedb9da5d8d11fe92fc1c4bb3fe51d1fc"
+  }
+}

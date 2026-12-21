@@ -1,0 +1,127 @@
+{
+  "workflowRunId": "workflow_run_07aae4f8-08ea-4f73-b44b-d4150b1bef8e",
+  "checkpoint": {
+    "id": "workflow_checkpoint_4ab97b1b-6047-482d-a1ab-c9e4ed635e1e",
+    "phase": "finished",
+    "superstep": 2,
+    "createdAt": "2026-12-21T00:32:24.374Z",
+    "completedNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "scheduledNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "matchedEdgeIds": [
+      "input-triage",
+      "triage-final"
+    ],
+    "nextNodeIds": [],
+    "state": {
+      "input": {
+        "number": 122
+      },
+      "nodes": {
+        "input": {
+          "number": 122
+        },
+        "triage": {
+          "id": "run_7b5fe076-788e-4dcd-bcaf-b4c2b3b68450",
+          "agentId": "triage",
+          "sessionId": "session_6ab307a5-ce85-45d8-87b6-ed0e79f73219",
+          "traceId": "trace_3bf054f2-ec5c-4296-b122-dea03bd9027a",
+          "content": "Recorded.",
+          "toolResults": [
+            {
+              "id": "call_122",
+              "name": "record_triage",
+              "ok": true,
+              "content": {
+                "recorded": true,
+                "number": 122,
+                "label": "docs",
+                "priority": "P3",
+                "note": "P3 docs: Typo in the setup README (2)",
+                "at": "2026-12-21T00:32:24.370Z"
+              },
+              "metadata": {
+                "durationMs": 0
+              }
+            }
+          ],
+          "learningItems": 1,
+          "memoriesWritten": 0
+        },
+        "final": "Recorded."
+      },
+      "steps": [
+        {
+          "nodeId": "input",
+          "kind": "input",
+          "status": "succeeded",
+          "superstep": 0,
+          "startedAt": "2026-12-21T00:32:24.365Z",
+          "endedAt": "2026-12-21T00:32:24.365Z",
+          "input": {
+            "number": 122
+          },
+          "output": {
+            "number": 122
+          }
+        },
+        {
+          "nodeId": "triage",
+          "kind": "agent",
+          "status": "succeeded",
+          "superstep": 1,
+          "startedAt": "2026-12-21T00:32:24.367Z",
+          "endedAt": "2026-12-21T00:32:24.373Z",
+          "input": "Issue #122: Typo in the setup README (2)\nReported by: reader\nBody: Step 3 says `npm run start` but the script is `npm start`.",
+          "output": {
+            "id": "run_7b5fe076-788e-4dcd-bcaf-b4c2b3b68450",
+            "agentId": "triage",
+            "sessionId": "session_6ab307a5-ce85-45d8-87b6-ed0e79f73219",
+            "traceId": "trace_3bf054f2-ec5c-4296-b122-dea03bd9027a",
+            "content": "Recorded.",
+            "toolResults": [
+              {
+                "id": "call_122",
+                "name": "record_triage",
+                "ok": true,
+                "content": {
+                  "recorded": true,
+                  "number": 122,
+                  "label": "docs",
+                  "priority": "P3",
+                  "note": "P3 docs: Typo in the setup README (2)",
+                  "at": "2026-12-21T00:32:24.370Z"
+                },
+                "metadata": {
+                  "durationMs": 0
+                }
+              }
+            ],
+            "learningItems": 1,
+            "memoriesWritten": 0
+          },
+          "runtimeRunId": "run_7b5fe076-788e-4dcd-bcaf-b4c2b3b68450",
+          "runtimeTraceId": "trace_3bf054f2-ec5c-4296-b122-dea03bd9027a"
+        },
+        {
+          "nodeId": "final",
+          "kind": "output",
+          "status": "succeeded",
+          "superstep": 2,
+          "startedAt": "2026-12-21T00:32:24.374Z",
+          "endedAt": "2026-12-21T00:32:24.374Z",
+          "input": "Recorded.",
+          "output": "Recorded."
+        }
+      ]
+    },
+    "graphFingerprint": "31e2722ce1ec28eebabafbf7f8fc8ced9a1f9ff3960e14ef951b85af03212ffe"
+  }
+}

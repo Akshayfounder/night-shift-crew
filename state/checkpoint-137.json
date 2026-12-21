@@ -1,0 +1,127 @@
+{
+  "workflowRunId": "workflow_run_75b0aab2-9537-48ec-b2c2-00ed31d8a80c",
+  "checkpoint": {
+    "id": "workflow_checkpoint_d04f1e8d-af1d-4ef2-82d3-b912e21c4f66",
+    "phase": "finished",
+    "superstep": 2,
+    "createdAt": "2026-12-21T00:32:24.509Z",
+    "completedNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "scheduledNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "matchedEdgeIds": [
+      "input-triage",
+      "triage-final"
+    ],
+    "nextNodeIds": [],
+    "state": {
+      "input": {
+        "number": 137
+      },
+      "nodes": {
+        "input": {
+          "number": 137
+        },
+        "triage": {
+          "id": "run_f846eded-1534-403a-93db-8114d5dbe2fd",
+          "agentId": "triage",
+          "sessionId": "session_834252e7-68d4-4425-b296-10fac76fc1a0",
+          "traceId": "trace_94c48f01-b49a-40c2-a4dd-43c8e979668e",
+          "content": "Recorded.",
+          "toolResults": [
+            {
+              "id": "call_137",
+              "name": "record_triage",
+              "ok": true,
+              "content": {
+                "recorded": true,
+                "number": 137,
+                "label": "bug",
+                "priority": "P1",
+                "note": "P1 bug: Copy button copies the wrong field (2)",
+                "at": "2026-12-21T00:32:24.505Z"
+              },
+              "metadata": {
+                "durationMs": 0
+              }
+            }
+          ],
+          "learningItems": 1,
+          "memoriesWritten": 0
+        },
+        "final": "Recorded."
+      },
+      "steps": [
+        {
+          "nodeId": "input",
+          "kind": "input",
+          "status": "succeeded",
+          "superstep": 0,
+          "startedAt": "2026-12-21T00:32:24.503Z",
+          "endedAt": "2026-12-21T00:32:24.503Z",
+          "input": {
+            "number": 137
+          },
+          "output": {
+            "number": 137
+          }
+        },
+        {
+          "nodeId": "triage",
+          "kind": "agent",
+          "status": "succeeded",
+          "superstep": 1,
+          "startedAt": "2026-12-21T00:32:24.503Z",
+          "endedAt": "2026-12-21T00:32:24.508Z",
+          "input": "Issue #137: Copy button copies the wrong field (2)\nReported by: support\nBody: On the invoice page the copy button copies the invoice number instead of the amount.",
+          "output": {
+            "id": "run_f846eded-1534-403a-93db-8114d5dbe2fd",
+            "agentId": "triage",
+            "sessionId": "session_834252e7-68d4-4425-b296-10fac76fc1a0",
+            "traceId": "trace_94c48f01-b49a-40c2-a4dd-43c8e979668e",
+            "content": "Recorded.",
+            "toolResults": [
+              {
+                "id": "call_137",
+                "name": "record_triage",
+                "ok": true,
+                "content": {
+                  "recorded": true,
+                  "number": 137,
+                  "label": "bug",
+                  "priority": "P1",
+                  "note": "P1 bug: Copy button copies the wrong field (2)",
+                  "at": "2026-12-21T00:32:24.505Z"
+                },
+                "metadata": {
+                  "durationMs": 0
+                }
+              }
+            ],
+            "learningItems": 1,
+            "memoriesWritten": 0
+          },
+          "runtimeRunId": "run_f846eded-1534-403a-93db-8114d5dbe2fd",
+          "runtimeTraceId": "trace_94c48f01-b49a-40c2-a4dd-43c8e979668e"
+        },
+        {
+          "nodeId": "final",
+          "kind": "output",
+          "status": "succeeded",
+          "superstep": 2,
+          "startedAt": "2026-12-21T00:32:24.509Z",
+          "endedAt": "2026-12-21T00:32:24.509Z",
+          "input": "Recorded.",
+          "output": "Recorded."
+        }
+      ]
+    },
+    "graphFingerprint": "dc7ea7808db9be80963132619b866e3a7269cab33ef80100e8562c5617744cec"
+  }
+}

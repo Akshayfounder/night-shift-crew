@@ -1,0 +1,127 @@
+{
+  "workflowRunId": "workflow_run_a17ca7a3-04ad-4f00-957c-500abe78ed71",
+  "checkpoint": {
+    "id": "workflow_checkpoint_3a3759a4-194a-471b-9f84-aa70c2a33c8c",
+    "phase": "finished",
+    "superstep": 2,
+    "createdAt": "2026-12-21T00:32:24.340Z",
+    "completedNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "scheduledNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "matchedEdgeIds": [
+      "input-triage",
+      "triage-final"
+    ],
+    "nextNodeIds": [],
+    "state": {
+      "input": {
+        "number": 119
+      },
+      "nodes": {
+        "input": {
+          "number": 119
+        },
+        "triage": {
+          "id": "run_cde8454a-74d3-4f3a-938f-46e05d930bcb",
+          "agentId": "triage",
+          "sessionId": "session_63a635e2-c382-4a71-b002-b1c3bc745efd",
+          "traceId": "trace_cad070f4-d356-453f-9be7-c6420700aed5",
+          "content": "Recorded.",
+          "toolResults": [
+            {
+              "id": "call_119",
+              "name": "record_triage",
+              "ok": true,
+              "content": {
+                "recorded": true,
+                "number": 119,
+                "label": "docs",
+                "priority": "P3",
+                "note": "P3 docs: Typo: 'recieve' in the confirmation email (1)",
+                "at": "2026-12-21T00:32:24.337Z"
+              },
+              "metadata": {
+                "durationMs": 0
+              }
+            }
+          ],
+          "learningItems": 1,
+          "memoriesWritten": 0
+        },
+        "final": "Recorded."
+      },
+      "steps": [
+        {
+          "nodeId": "input",
+          "kind": "input",
+          "status": "succeeded",
+          "superstep": 0,
+          "startedAt": "2026-12-21T00:32:24.334Z",
+          "endedAt": "2026-12-21T00:32:24.334Z",
+          "input": {
+            "number": 119
+          },
+          "output": {
+            "number": 119
+          }
+        },
+        {
+          "nodeId": "triage",
+          "kind": "agent",
+          "status": "succeeded",
+          "superstep": 1,
+          "startedAt": "2026-12-21T00:32:24.334Z",
+          "endedAt": "2026-12-21T00:32:24.340Z",
+          "input": "Issue #119: Typo: 'recieve' in the confirmation email (1)\nReported by: support\nBody: The confirmation email says 'recieve'.",
+          "output": {
+            "id": "run_cde8454a-74d3-4f3a-938f-46e05d930bcb",
+            "agentId": "triage",
+            "sessionId": "session_63a635e2-c382-4a71-b002-b1c3bc745efd",
+            "traceId": "trace_cad070f4-d356-453f-9be7-c6420700aed5",
+            "content": "Recorded.",
+            "toolResults": [
+              {
+                "id": "call_119",
+                "name": "record_triage",
+                "ok": true,
+                "content": {
+                  "recorded": true,
+                  "number": 119,
+                  "label": "docs",
+                  "priority": "P3",
+                  "note": "P3 docs: Typo: 'recieve' in the confirmation email (1)",
+                  "at": "2026-12-21T00:32:24.337Z"
+                },
+                "metadata": {
+                  "durationMs": 0
+                }
+              }
+            ],
+            "learningItems": 1,
+            "memoriesWritten": 0
+          },
+          "runtimeRunId": "run_cde8454a-74d3-4f3a-938f-46e05d930bcb",
+          "runtimeTraceId": "trace_cad070f4-d356-453f-9be7-c6420700aed5"
+        },
+        {
+          "nodeId": "final",
+          "kind": "output",
+          "status": "succeeded",
+          "superstep": 2,
+          "startedAt": "2026-12-21T00:32:24.340Z",
+          "endedAt": "2026-12-21T00:32:24.340Z",
+          "input": "Recorded.",
+          "output": "Recorded."
+        }
+      ]
+    },
+    "graphFingerprint": "3fe62a1c05d4883c355c08f8bad48a74cbae838f61d0b2902d0128ff8af2f61b"
+  }
+}

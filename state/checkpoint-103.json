@@ -1,0 +1,127 @@
+{
+  "workflowRunId": "workflow_run_758cf5a8-9de9-4df8-909c-f7ac701817fe",
+  "checkpoint": {
+    "id": "workflow_checkpoint_434be2cf-6463-464c-ad11-0fb0a363ebdb",
+    "phase": "finished",
+    "superstep": 2,
+    "createdAt": "2026-12-21T00:32:24.118Z",
+    "completedNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "scheduledNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "matchedEdgeIds": [
+      "input-triage",
+      "triage-final"
+    ],
+    "nextNodeIds": [],
+    "state": {
+      "input": {
+        "number": 103
+      },
+      "nodes": {
+        "input": {
+          "number": 103
+        },
+        "triage": {
+          "id": "run_ebe539a4-faf7-49bc-8658-fed50c93877e",
+          "agentId": "triage",
+          "sessionId": "session_374a40be-5232-4d46-be1c-f0f2491dc083",
+          "traceId": "trace_92415ee8-d410-4407-8b5f-fc6cac621576",
+          "content": "Recorded.",
+          "toolResults": [
+            {
+              "id": "call_103",
+              "name": "record_triage",
+              "ok": true,
+              "content": {
+                "recorded": true,
+                "number": 103,
+                "label": "bug",
+                "priority": "P1",
+                "note": "P1 bug: Upgrade requests to 2.x throws on import (1)",
+                "at": "2026-12-21T00:32:24.088Z"
+              },
+              "metadata": {
+                "durationMs": 0
+              }
+            }
+          ],
+          "learningItems": 1,
+          "memoriesWritten": 0
+        },
+        "final": "Recorded."
+      },
+      "steps": [
+        {
+          "nodeId": "input",
+          "kind": "input",
+          "status": "succeeded",
+          "superstep": 0,
+          "startedAt": "2026-12-21T00:32:24.071Z",
+          "endedAt": "2026-12-21T00:32:24.071Z",
+          "input": {
+            "number": 103
+          },
+          "output": {
+            "number": 103
+          }
+        },
+        {
+          "nodeId": "triage",
+          "kind": "agent",
+          "status": "succeeded",
+          "superstep": 1,
+          "startedAt": "2026-12-21T00:32:24.073Z",
+          "endedAt": "2026-12-21T00:32:24.110Z",
+          "input": "Issue #103: Upgrade requests to 2.x throws on import (1)\nReported by: dev\nBody: After upgrading, `import x from 'pkg'` fails with ERR_REQUIRE_ESM. The 1.x version worked.",
+          "output": {
+            "id": "run_ebe539a4-faf7-49bc-8658-fed50c93877e",
+            "agentId": "triage",
+            "sessionId": "session_374a40be-5232-4d46-be1c-f0f2491dc083",
+            "traceId": "trace_92415ee8-d410-4407-8b5f-fc6cac621576",
+            "content": "Recorded.",
+            "toolResults": [
+              {
+                "id": "call_103",
+                "name": "record_triage",
+                "ok": true,
+                "content": {
+                  "recorded": true,
+                  "number": 103,
+                  "label": "bug",
+                  "priority": "P1",
+                  "note": "P1 bug: Upgrade requests to 2.x throws on import (1)",
+                  "at": "2026-12-21T00:32:24.088Z"
+                },
+                "metadata": {
+                  "durationMs": 0
+                }
+              }
+            ],
+            "learningItems": 1,
+            "memoriesWritten": 0
+          },
+          "runtimeRunId": "run_ebe539a4-faf7-49bc-8658-fed50c93877e",
+          "runtimeTraceId": "trace_92415ee8-d410-4407-8b5f-fc6cac621576"
+        },
+        {
+          "nodeId": "final",
+          "kind": "output",
+          "status": "succeeded",
+          "superstep": 2,
+          "startedAt": "2026-12-21T00:32:24.115Z",
+          "endedAt": "2026-12-21T00:32:24.115Z",
+          "input": "Recorded.",
+          "output": "Recorded."
+        }
+      ]
+    },
+    "graphFingerprint": "08a146ec3a03e698a217a55d4ac65195eb5e68d8629c526d5148b0f0454a69bf"
+  }
+}

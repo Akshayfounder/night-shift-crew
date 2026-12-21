@@ -1,0 +1,127 @@
+{
+  "workflowRunId": "workflow_run_1ecff337-357e-48c8-aff1-fe1955c6355c",
+  "checkpoint": {
+    "id": "workflow_checkpoint_ee2b5204-edc6-4249-aca0-2e0ecda20215",
+    "phase": "finished",
+    "superstep": 2,
+    "createdAt": "2026-12-21T00:32:24.145Z",
+    "completedNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "scheduledNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "matchedEdgeIds": [
+      "input-triage",
+      "triage-final"
+    ],
+    "nextNodeIds": [],
+    "state": {
+      "input": {
+        "number": 104
+      },
+      "nodes": {
+        "input": {
+          "number": 104
+        },
+        "triage": {
+          "id": "run_26da5ca7-de1b-4f60-847f-eb4ff057da6a",
+          "agentId": "triage",
+          "sessionId": "session_3363e091-0dc6-4717-8783-61649a8d86cd",
+          "traceId": "trace_4f6e70c9-6e07-4d0a-bc6f-eb904b262988",
+          "content": "Recorded.",
+          "toolResults": [
+            {
+              "id": "call_104",
+              "name": "record_triage",
+              "ok": true,
+              "content": {
+                "recorded": true,
+                "number": 104,
+                "label": "bug",
+                "priority": "P2",
+                "note": "P2 bug: Export to CSV loses the last row (1)",
+                "at": "2026-12-21T00:32:24.133Z"
+              },
+              "metadata": {
+                "durationMs": 0
+              }
+            }
+          ],
+          "learningItems": 1,
+          "memoriesWritten": 0
+        },
+        "final": "Recorded."
+      },
+      "steps": [
+        {
+          "nodeId": "input",
+          "kind": "input",
+          "status": "succeeded",
+          "superstep": 0,
+          "startedAt": "2026-12-21T00:32:24.123Z",
+          "endedAt": "2026-12-21T00:32:24.123Z",
+          "input": {
+            "number": 104
+          },
+          "output": {
+            "number": 104
+          }
+        },
+        {
+          "nodeId": "triage",
+          "kind": "agent",
+          "status": "succeeded",
+          "superstep": 1,
+          "startedAt": "2026-12-21T00:32:24.124Z",
+          "endedAt": "2026-12-21T00:32:24.144Z",
+          "input": "Issue #104: Export to CSV loses the last row (1)\nReported by: analyst\nBody: Every export is missing the final record. Visible with more than 10 rows.",
+          "output": {
+            "id": "run_26da5ca7-de1b-4f60-847f-eb4ff057da6a",
+            "agentId": "triage",
+            "sessionId": "session_3363e091-0dc6-4717-8783-61649a8d86cd",
+            "traceId": "trace_4f6e70c9-6e07-4d0a-bc6f-eb904b262988",
+            "content": "Recorded.",
+            "toolResults": [
+              {
+                "id": "call_104",
+                "name": "record_triage",
+                "ok": true,
+                "content": {
+                  "recorded": true,
+                  "number": 104,
+                  "label": "bug",
+                  "priority": "P2",
+                  "note": "P2 bug: Export to CSV loses the last row (1)",
+                  "at": "2026-12-21T00:32:24.133Z"
+                },
+                "metadata": {
+                  "durationMs": 0
+                }
+              }
+            ],
+            "learningItems": 1,
+            "memoriesWritten": 0
+          },
+          "runtimeRunId": "run_26da5ca7-de1b-4f60-847f-eb4ff057da6a",
+          "runtimeTraceId": "trace_4f6e70c9-6e07-4d0a-bc6f-eb904b262988"
+        },
+        {
+          "nodeId": "final",
+          "kind": "output",
+          "status": "succeeded",
+          "superstep": 2,
+          "startedAt": "2026-12-21T00:32:24.145Z",
+          "endedAt": "2026-12-21T00:32:24.145Z",
+          "input": "Recorded.",
+          "output": "Recorded."
+        }
+      ]
+    },
+    "graphFingerprint": "02c15ee9977108b49ae66a7054eb0dec66c18268baf627a9c12b172e361714dd"
+  }
+}

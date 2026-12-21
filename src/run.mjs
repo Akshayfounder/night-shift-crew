@@ -26,6 +26,7 @@ const TRIAGE = join(STATE, "triage.jsonl");
 const argv = new Set(process.argv.slice(2));
 const dryRun = argv.has("--dry-run");
 const once = argv.has("--once");
+const reportOnly = argv.has("--report-only");
 
 function env(name, fallback) {
   if (process.env[name]) return process.env[name];
@@ -95,7 +96,7 @@ async function main() {
   mkdirSync(RUNS, { recursive: true });
   mkdirSync(STATE, { recursive: true });
 
-  const issues = loadInbox();
+  const issues = reportOnly ? [] : loadInbox();
   const intervalMs = Number(env("INTERVAL_MINUTES", "10")) * 60_000;
   const durationMs = Number(env("DURATION_HOURS", "6")) * 3_600_000;
   const startedAt = Date.now();

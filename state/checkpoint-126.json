@@ -1,0 +1,127 @@
+{
+  "workflowRunId": "workflow_run_99e89750-51f9-4f24-b9da-2a8739dc9203",
+  "checkpoint": {
+    "id": "workflow_checkpoint_70c898bc-fa4f-48d3-8655-7e070a229db4",
+    "phase": "finished",
+    "superstep": 2,
+    "createdAt": "2026-12-21T00:32:24.411Z",
+    "completedNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "scheduledNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "matchedEdgeIds": [
+      "input-triage",
+      "triage-final"
+    ],
+    "nextNodeIds": [],
+    "state": {
+      "input": {
+        "number": 126
+      },
+      "nodes": {
+        "input": {
+          "number": 126
+        },
+        "triage": {
+          "id": "run_46aa0c15-e1cc-4abe-925d-1dcb44e90dc3",
+          "agentId": "triage",
+          "sessionId": "session_38fd55c4-ecd8-4ab6-bb3e-3c655da423e2",
+          "traceId": "trace_35f74bb0-0d98-471f-8008-04f84ab68599",
+          "content": "Recorded.",
+          "toolResults": [
+            {
+              "id": "call_126",
+              "name": "record_triage",
+              "ok": true,
+              "content": {
+                "recorded": true,
+                "number": 126,
+                "label": "bug",
+                "priority": "P1",
+                "note": "P1 bug: Flaky test: cart total (2)",
+                "at": "2026-12-21T00:32:24.408Z"
+              },
+              "metadata": {
+                "durationMs": 1
+              }
+            }
+          ],
+          "learningItems": 1,
+          "memoriesWritten": 0
+        },
+        "final": "Recorded."
+      },
+      "steps": [
+        {
+          "nodeId": "input",
+          "kind": "input",
+          "status": "succeeded",
+          "superstep": 0,
+          "startedAt": "2026-12-21T00:32:24.404Z",
+          "endedAt": "2026-12-21T00:32:24.404Z",
+          "input": {
+            "number": 126
+          },
+          "output": {
+            "number": 126
+          }
+        },
+        {
+          "nodeId": "triage",
+          "kind": "agent",
+          "status": "succeeded",
+          "superstep": 1,
+          "startedAt": "2026-12-21T00:32:24.405Z",
+          "endedAt": "2026-12-21T00:32:24.411Z",
+          "input": "Issue #126: Flaky test: cart total (2)\nReported by: maintainer\nBody: The cart total test fails about one run in five, always on rounding.",
+          "output": {
+            "id": "run_46aa0c15-e1cc-4abe-925d-1dcb44e90dc3",
+            "agentId": "triage",
+            "sessionId": "session_38fd55c4-ecd8-4ab6-bb3e-3c655da423e2",
+            "traceId": "trace_35f74bb0-0d98-471f-8008-04f84ab68599",
+            "content": "Recorded.",
+            "toolResults": [
+              {
+                "id": "call_126",
+                "name": "record_triage",
+                "ok": true,
+                "content": {
+                  "recorded": true,
+                  "number": 126,
+                  "label": "bug",
+                  "priority": "P1",
+                  "note": "P1 bug: Flaky test: cart total (2)",
+                  "at": "2026-12-21T00:32:24.408Z"
+                },
+                "metadata": {
+                  "durationMs": 1
+                }
+              }
+            ],
+            "learningItems": 1,
+            "memoriesWritten": 0
+          },
+          "runtimeRunId": "run_46aa0c15-e1cc-4abe-925d-1dcb44e90dc3",
+          "runtimeTraceId": "trace_35f74bb0-0d98-471f-8008-04f84ab68599"
+        },
+        {
+          "nodeId": "final",
+          "kind": "output",
+          "status": "succeeded",
+          "superstep": 2,
+          "startedAt": "2026-12-21T00:32:24.411Z",
+          "endedAt": "2026-12-21T00:32:24.411Z",
+          "input": "Recorded.",
+          "output": "Recorded."
+        }
+      ]
+    },
+    "graphFingerprint": "fcfaa7ebc998d33b37791910e6b1c11b50ef55253305145fd70debfd64a84a9e"
+  }
+}

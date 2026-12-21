@@ -1,0 +1,127 @@
+{
+  "workflowRunId": "workflow_run_89ba81f8-d613-4da5-b65f-a9485760ddd6",
+  "checkpoint": {
+    "id": "workflow_checkpoint_dfa5201c-8599-47eb-8f5a-84f773278f9c",
+    "phase": "finished",
+    "superstep": 2,
+    "createdAt": "2026-12-21T00:32:24.402Z",
+    "completedNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "scheduledNodeIds": [
+      "input",
+      "triage",
+      "final"
+    ],
+    "matchedEdgeIds": [
+      "input-triage",
+      "triage-final"
+    ],
+    "nextNodeIds": [],
+    "state": {
+      "input": {
+        "number": 125
+      },
+      "nodes": {
+        "input": {
+          "number": 125
+        },
+        "triage": {
+          "id": "run_397c0ea1-0642-4867-9694-2308b1052233",
+          "agentId": "triage",
+          "sessionId": "session_0846f71c-6e72-4744-ab98-c4720b6a14b6",
+          "traceId": "trace_631c9875-d19a-4400-84cf-3245420d2466",
+          "content": "Recorded.",
+          "toolResults": [
+            {
+              "id": "call_125",
+              "name": "record_triage",
+              "ok": true,
+              "content": {
+                "recorded": true,
+                "number": 125,
+                "label": "security",
+                "priority": "P0",
+                "note": "P0 security: API key printed in the error page (2)",
+                "at": "2026-12-21T00:32:24.398Z"
+              },
+              "metadata": {
+                "durationMs": 0
+              }
+            }
+          ],
+          "learningItems": 1,
+          "memoriesWritten": 0
+        },
+        "final": "Recorded."
+      },
+      "steps": [
+        {
+          "nodeId": "input",
+          "kind": "input",
+          "status": "succeeded",
+          "superstep": 0,
+          "startedAt": "2026-12-21T00:32:24.392Z",
+          "endedAt": "2026-12-21T00:32:24.392Z",
+          "input": {
+            "number": 125
+          },
+          "output": {
+            "number": 125
+          }
+        },
+        {
+          "nodeId": "triage",
+          "kind": "agent",
+          "status": "succeeded",
+          "superstep": 1,
+          "startedAt": "2026-12-21T00:32:24.392Z",
+          "endedAt": "2026-12-21T00:32:24.401Z",
+          "input": "Issue #125: API key printed in the error page (2)\nReported by: security\nBody: When a request fails the full Authorization header is shown in the HTML error. That leaks the key.",
+          "output": {
+            "id": "run_397c0ea1-0642-4867-9694-2308b1052233",
+            "agentId": "triage",
+            "sessionId": "session_0846f71c-6e72-4744-ab98-c4720b6a14b6",
+            "traceId": "trace_631c9875-d19a-4400-84cf-3245420d2466",
+            "content": "Recorded.",
+            "toolResults": [
+              {
+                "id": "call_125",
+                "name": "record_triage",
+                "ok": true,
+                "content": {
+                  "recorded": true,
+                  "number": 125,
+                  "label": "security",
+                  "priority": "P0",
+                  "note": "P0 security: API key printed in the error page (2)",
+                  "at": "2026-12-21T00:32:24.398Z"
+                },
+                "metadata": {
+                  "durationMs": 0
+                }
+              }
+            ],
+            "learningItems": 1,
+            "memoriesWritten": 0
+          },
+          "runtimeRunId": "run_397c0ea1-0642-4867-9694-2308b1052233",
+          "runtimeTraceId": "trace_631c9875-d19a-4400-84cf-3245420d2466"
+        },
+        {
+          "nodeId": "final",
+          "kind": "output",
+          "status": "succeeded",
+          "superstep": 2,
+          "startedAt": "2026-12-21T00:32:24.401Z",
+          "endedAt": "2026-12-21T00:32:24.401Z",
+          "input": "Recorded.",
+          "output": "Recorded."
+        }
+      ]
+    },
+    "graphFingerprint": "e3e5825376373494480db0ff30a94bbec945204676e01d1e48a732e6468da1e9"
+  }
+}
