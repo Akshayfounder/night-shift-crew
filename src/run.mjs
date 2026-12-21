@@ -14,12 +14,12 @@
 import { appendFileSync, existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { buildReport, handoverPage, openRouterModel, triageOne } from "./crew.mjs";
+import { buildReport, handoverPage, openRouterModel, sonarGate, triageOne } from "./crew.mjs";
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const RUNS = join(ROOT, "runs");
 const STATE = join(ROOT, "state");
-const LOG = join(RUNS, "night-shift.log");
+const LOG = join(RUNS, process.env.LOG_FILE || "night-shift.log");
 const PROGRESS = join(STATE, "progress.json");
 const TRIAGE = join(STATE, "triage.jsonl");
 
@@ -135,7 +135,8 @@ async function main() {
 
     const records = loadRecords();
     if (records.length > 0) {
-      writeFileSync(join(RUNS, "morning-report.md"), `${buildReport(records)}\n`);
+      const gate = reportOnly || !dryRun ? await sonarGate() : null;
+      writeFileSync(join(RUNS, "morning-report.md"), `${buildReport(records, new Date().toISOString().slice(0, 10), gate)}\n`);
       writeFileSync(join(RUNS, "handover.html"), handoverPage(records, issues));
       log(`morning report and handover sheet written for ${records.length} issues`);
     }

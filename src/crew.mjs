@@ -155,7 +155,7 @@ export function reviewDate(row) {
   return row.nextReview ?? nextReview(row.priority, new Date(row.at));
 }
 
-export function buildReport(records, today = new Date().toISOString().slice(0, 10)) {
+export function buildReport(records, today = new Date().toISOString().slice(0, 10), gate = null) {
   const due = records.filter((row) => reviewDate(row) <= today);
   const counts = records.reduce((all, row) => ({ ...all, [row.label]: (all[row.label] ?? 0) + 1 }), {});
   const lines = [`# Morning report`, "", `**${due.length} ${due.length === 1 ? "issue needs" : "issues need"} you today.**`, ""];
@@ -169,6 +169,7 @@ export function buildReport(records, today = new Date().toISOString().slice(0, 1
   }
   lines.push("## Covered", "", `${records.length} issues triaged: ` +
     Object.entries(counts).map(([label, count]) => `${count} ${label}`).join(", ") + ".", "");
+  if (gate) lines.push("## SonarQube", "", gate, "");
   const next = records.filter((row) => reviewDate(row) > today).sort((a, b) => reviewDate(a).localeCompare(reviewDate(b)));
   if (next.length) {
     lines.push("## Coming back", "");
@@ -219,4 +220,24 @@ ${rows}
 </tbody></table>
 </body></html>
 `;
+}
+
+/**
+ * The quality gate, read the way a maintainer would read it before trusting the night's work.
+ * Public project, so no token is involved; a failure here is reported, never thrown, because the
+ * morning report is worth more than the gate line it is missing.
+ */
+export async function sonarGate(projectKey = process.env.SONAR_PROJECT_KEY || "Akshayfounder_night-shift-crew", fetchImpl = globalThis.fetch) {
+  try {
+    const response = await fetchImpl(`https://sonarcloud.io/api/qualitygates/project_status?projectKey=${encodeURIComponent(projectKey)}`);
+    if (!response.ok) return `Quality gate: could not be read (HTTP ${response.status}).`;
+    const body = await response.json();
+    const status = body?.projectStatus?.status;
+    const failed = (body?.projectStatus?.conditions ?? []).filter((row) => row.status === "ERROR").map((row) => row.metricKey);
+    if (status === "OK") return "Quality gate: **Passed** on main.";
+    if (!status) return "Quality gate: could not be read (no status in the response).";
+    return `Quality gate: **${status}** on main${failed.length ? `, failing: ${failed.join(", ")}` : ""}. This needs you before the next shift.`;
+  } catch (error) {
+    return `Quality gate: could not be read (${error.message}).`;
+  }
 }

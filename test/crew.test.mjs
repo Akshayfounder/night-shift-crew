@@ -4,7 +4,7 @@ import { mkdtempSync, readFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { decide, startScriptedServer } from "../src/scripted-server.mjs";
-import { buildReport, handoverPage, nextReview, recordTriageTool } from "../src/crew.mjs";
+import { buildReport, handoverPage, nextReview, recordTriageTool, sonarGate } from "../src/crew.mjs";
 
 test("security reports outrank everything else", () => {
   assert.deepEqual(decide("The error page leaks the Authorization token"), { label: "security", priority: "P0" });
@@ -101,4 +101,19 @@ test("the handover sheet escapes issue text instead of injecting it", () => {
   const html = handoverPage(records, [], "2026-12-21");
   assert.ok(!html.includes("<script>alert(1)</script>"));
   assert.match(html, /&lt;script&gt;/);
+});
+
+test("the report carries the SonarQube gate line the agents read", async () => {
+  const ok = await sonarGate("proj", async () => ({ ok: true, json: async () => ({ projectStatus: { status: "OK", conditions: [] } }) }));
+  assert.match(ok, /Passed/);
+  const failed = await sonarGate("proj", async () => ({
+    ok: true,
+    json: async () => ({ projectStatus: { status: "ERROR", conditions: [{ metricKey: "new_coverage", status: "ERROR" }] } })
+  }));
+  assert.match(failed, /ERROR/);
+  assert.match(failed, /new_coverage/);
+  const down = await sonarGate("proj", async () => { throw new Error("network down"); });
+  assert.match(down, /could not be read/);
+  const report = buildReport([], "2026-12-21", "Quality gate: **Passed** on main.");
+  assert.match(report, /## SonarQube/);
 });
