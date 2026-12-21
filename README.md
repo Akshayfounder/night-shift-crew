@@ -9,6 +9,12 @@ exactly what the agents did while nobody was watching.
 
 Built for **Night Shift** (WeMakeDevs, December 2026): written with **Tirion** and run on **Omega**.
 
+## The quality gate is live, not a screenshot
+
+SonarQube Cloud runs **automatic analysis** on this repository: every push to `main` is analysed and the badge at
+the top of this file is the current gate result, not a captured image. There is no token, no scanner and no CI
+step behind it, so nothing here can go stale: `https://sonarcloud.io/project/overview?id=Akshayfounder_night-shift-crew`.
+
 ## What it does
 
 Each issue gets one label (`bug`, `docs`, `deps`, `tests`, `performance`, `security`, `question`),
